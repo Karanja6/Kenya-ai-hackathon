@@ -1,0 +1,9 @@
+pydantic>=2.0
+requests>=2.31
+pandas>=2.0
+feedparser>=6.0
+python-dotenv>=1.0
+geopy>=2.3
+numpy>=1.26
+psycopg2-binary>=2.9
+pdfplumber>=0.10

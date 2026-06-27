@@ -1,0 +1,142 @@
+crop_name,variety,category,soil_type,rainfall_min_mm,rainfall_max_mm,temperature_min_c,temperature_max_c,relative_humidity_min_percent,relative_humidity_max_percent,soil_ph_min,soil_ph_max,altitude_min_m,altitude_max_m,drainage_requirement
+Amaranth,Standard,vegetable,Loamy,500,1000,20,30,60,85,6,7.5,0,2000,well-drained
+Arrowroot,Standard,root,Clay Loam,1200,2500,18,25,70,95,5.5,7,0,2200,poorly-drained
+Arrowroot,Standard,legume,Clay,1200,2500,18,25,70,95,5.5,7,0,2200,poorly-drained
+BambaraNuts,Standard,legume,Sandy,400,800,20,30,50,80,5.5,7.5,0,2000,well-drained
+Banana,Standard,Fruit,Loamy,1200,2500,20,30,70,95,5.5,7,0,2000,well-drained
+Barley,Standard,cereals,Clay,400,900,10,25,50,80,6,8,1500,3000,well-drained
+Barley,Standard,cereals,Silt,400,900,10,25,50,80,6,8,1500,3000,well-drained
+Barley,Standard,cereals,Loamy,400,900,10,25,50,80,6,8,1500,3000,well-drained
+Beetroot,Detroit Dark Red,vegetable,Sandy Loam,400,800,15,25,60,85,6,7,1200,2500,well-drained
+Cabbage,Standard,vegetable,Loamy,600,1200,15,20,70,90,6,6.5,1200,2500,well-drained
+Capsicum,Standard,vegetable,Loamy,600,1200,18,30,60,85,6,7,0,2000,well-drained
+Carrot,Nairobi F1,vegetable,Sandy Loam,400,800,15,25,60,85,6,7,1500,2500,well-drained
+Cassava,Standard,root,Sandy Loam,500,1500,25,35,60,85,5.5,7,0,1800,well-drained
+Coffee,arabica,cash crops,Loamy,1000,2000,15,24,60,85,5,6.5,1200,2200,well-drained
+Coffee,robusta,cash crops,Clay Loam,1200,2500,18,30,70,90,5,7,0,1500,well-drained
+Coffee,SL28,,,,,,,,,,,,,
+Coffee,SL34,,,,,,,,,,,,,
+Coffee,K7,,,,,,,,,,,,,
+Coffee,Ruiru 11,,,,,,,,,,,,,
+Coffee,Grafted,,,,,,,,,,,,,
+Coffee,Batian,,,,,,,,,,,,,
+Coriander,Standard,vegetable,Loamy,500,900,15,30,60,85,6,7.5,0,2000,well-drained
+Cotton,Standard,cash crops,Loamy,500,1200,18,32,50,80,5.5,7.5,0,1500,well-drained
+Cotton,Standard,cash crops,Sandy,500,1200,18,32,50,80,5.5,7.5,0,1500,well-drained
+Cotton,Standard,cash crops,Clay,500,1200,18,32,55,85,5.5,8,0,1500,moderate
+Cotton,Standard,cash crops,Silt,500,1200,18,32,50,80,5.5,7.5,0,1500,well-drained
+Cowpeas,Standard,legume,Sandy Loam,400,800,20,30,50,80,5.5,7.5,0,2000,well-drained
+Garlic,Standard,vegetable,Loamy,400,900,12,25,60,80,6,7.5,1200,2500,well-drained
+GreenGram,Standard,legume,Sandy Loam,400,800,20,30,50,80,5.5,7.5,0,2000,well-drained
+Groundnuts,Standard,legume,Sandy Loam,500,1000,20,30,50,85,5.5,7.5,0,1800,well-drained
+Guava,Standard,Fruit,Sandy Loam,600,1200,18,30,55,85,5,7.5,0,2000,well-drained
+Kale,Standard,vegetable,Loamy,500,1200,10,25,60,85,6,7.5,1200,2500,well-drained
+Lemon,Standard,Fruit,Loamy,800,1400,20,32,60,85,5.5,7.5,0,1800,well-drained
+Lettuce,Standard,vegetable,Loamy,400,800,10,20,60,80,6,7,1200,2500,well-drained
+Lime,Standard,Fruit,Sandy Loam,800,1500,20,32,60,85,5,7.5,0,1800,well-drained
+Lucerne,alfalfa,fodder,Loamy,500,1000,15,25,50,80,6.5,7.5,0,2500,well-drained
+Macadamia,Standard,tree,Loamy,1000,1800,18,30,60,85,5,6.5,800,1800,well-drained
+Maize,Sweet,cereals,Sandy,600,1200,18,30,55,85,5.5,7.5,0,2200,well-drained
+Maize,Dent,cereals,Clay,500,1100,18,32,50,85,5,7.5,0,2000,well-drained
+Maize,Dent,cereals,Saline,500,900,18,32,45,80,6,8.2,0,1500,moderate
+Maize,Dent,cereals,Loamy,500,1200,18,30,55,85,5.5,7.5,0,2400,well-drained
+Maize,Flint,cereals,Silt,600,1200,18,30,55,85,5.5,7.5,0,2200,well-drained
+Maize,Standard,cereals,Red Soil,600,1200,18,30,55,85,5.5,7,0,2000,well-drained
+Maize,Sweet,cereals,Clay,500,1200,18,32,50,85,5.5,7.5,0,2200,well-drained
+Maize,Dent,cereals,Sandy,500,1200,18,32,50,85,5.5,7.5,0,2200,well-drained
+,,,,,,,,,,,,,,
+Mango,Standard,Fruit,Sandy Loam,750,1500,24,35,50,80,5.5,7.5,0,1200,well-drained
+Millet,Standard,cereals,Clay,500,900,20,35,50,80,5,7.5,0,2000,well-drained
+Millet,Standard,cereals,Sandy,500,900,20,35,45,80,4.8,7,0,2000,well-drained
+Millet,Standard,cereals,Loamy,500,900,20,35,50,80,5,7.5,0,2000,well-drained
+Millet,Standard,cereals,Silt,500,900,20,35,50,80,5,7.5,0,2000,well-drained
+NapierGrass,Standard,fodder,Loamy,800,1500,18,30,60,85,5.5,7.5,0,2000,well-drained
+Onion,Standard,vegetable,Loamy,500,1000,15,25,60,85,5.5,7,0,2000,well-drained
+Orange,Standard,Fruit,Loamy,800,1400,20,33,60,85,5.5,7.5,0,1800,well-drained
+PassionFruit,Standard,Fruit,Loamy,900,1500,18,30,60,85,5.5,7.5,0,2000,well-drained
+Pawpaw,Standard,Fruit,Loamy,1000,2000,20,35,60,85,5.5,7.5,0,1500,well-drained
+PigeonPeas,Standard,legume,Sandy Loam,400,900,20,32,50,85,5.5,7.5,0,2000,well-drained
+Pineapple,Standard,Fruit,Sandy Loam,1000,1500,18,32,60,85,4.5,6.5,0,1500,well-drained
+Potato,Standard,vegetable,Loamy,500,1200,15,25,60,90,5,6.5,1200,3000,well-drained
+Pumpkin,Standard,vegetable,Loamy,600,1200,18,30,60,85,6,7.5,0,2000,well-drained
+Pyrethrum,Standard,cash crops,Loamy,1000,2000,15,22,70,90,5.5,6.5,1800,2800,well-drained
+Pyrethrum,Standard,cash crops,Loamy,1000,2000,12,22,70,90,5.5,6.5,1800,2800,well-drained
+Rice,Standard,cereals,Alluvial,900,2500,20,40,60,90,5,8,0,2500,irrigated
+Rice,Standard,cereals,Loamy,900,2500,20,40,60,90,5,8,0,2500,irrigated
+Rice,Standard,cereals,Clay,900,2500,20,40,60,90,5,8,0,2500,irrigated
+Rice,Standard,cereals,Silt,900,2500,20,40,60,90,5,8,0,2500,irrigated
+Rice,Jasmine,cereals,Saline,900,2500,20,40,60,90,5,8,0,2500,irrigated
+Rice,Arborio,cereals,Clay,900,2500,20,40,60,90,5,8,0,2500,irrigated
+Rice,Basmati,cereals,Clay,900,2500,20,40,60,90,5,8,0,2500,irrigated
+Sesame,Standard,oil crops,Sandy Loam,300,800,25,35,40,70,5.5,7.5,0,1500,well-drained
+Soybeans,Standard,legume,Loamy,500,1000,20,30,60,85,5.5,7,0,2000,well-drained
+Soybeans,Standard,legume,Loamy,450,1000,20,30,60,85,5.5,7,0,2000,well-drained
+Spinach,Standard,vegetable,Loamy,500,1000,10,25,60,85,6,7.5,1200,2500,well-drained
+Sugarcane,Standard,sugar crops,Loamy,1500,2500,21,30,60,90,6,7.5,0,2000,well-drained
+Sugarcane,Standard,sugar crops,Black Cotton Soil,1500,2500,21,30,60,90,6,8,0,2000,well-drained
+Sugarcane,Standard,sugar crops,Red Loamy,1500,2500,21,30,60,90,6,8,0,2000,well-drained
+Sugarcane,Standard,sugar crops,Brown Loamy,1500,2500,21,30,60,90,6,8,0,2000,well-drained
+Sugarcane,Standard,sugar crops,Clay Loam,1500,2500,21,30,60,90,6,8,0,2000,well-drained
+Sugarcane,Co 86032,sugar crops,Clay,1200,2500,20,32,60,85,6,8,0,2000,well-drained
+Sugarcane,Co 0238,sugar crops,Silt,1200,2500,20,32,60,85,6,8,0,2000,well-drained
+Sugarcane,Co 99004,sugar crops,Saline,1200,2500,20,32,55,85,6.5,8.5,0,2000,moderate
+Sugarcane,Standard,sugar crops,Sandy,1200,2500,20,32,55,85,6,8,0,2000,well-drained
+Sunflower,Standard,oil crops,Loamy,400,1000,15,30,50,80,6,7.5,0,2500,well-drained
+SweetPotato,Standard,root,Loamy,500,1200,18,30,60,85,5.5,6.5,0,2500,well-drained
+Tea,Standard,cash crops,Acidic Loamy,1200,2500,18,25,70,90,4.5,5.5,1500,2500,well-drained
+Tea,Standard,cash crops,Acidic Loamy,1200,2500,15,25,70,90,4.5,5.5,1500,2500,well-drained
+Thinai(Foxtail Millet),Standard,cereals,Alluvial,500,900,20,30,40,75,5.5,7,0,2000,well-drained
+Thinai(Foxtail Millet),Standard,cereals,Loamy,500,900,20,30,40,75,5.5,7,0,2000,well-drained
+Tomato,Standard,vegetable,Loamy,500,1200,18,30,60,85,5.5,7.5,0,2000,well-drained
+Tomato,Cherry,vegetable,Sandy Loam,500,1200,18,30,60,85,5.5,7.5,0,2000,well-drained
+Tomato,Roma,vegetable,Loamy,500,1200,18,30,60,85,5.5,7.5,0,2000,well-drained
+Tomato,Beefsteak,vegetable,Loamy,500,1200,18,30,60,85,5.5,7.5,0,2000,well-drained
+TreeTomato,Standard,Fruit,Loamy,800,1500,15,25,60,85,5.5,7,1200,3000,well-drained
+Varagu(Kodo Millet),Standard,cereals,Clay,400,900,25,35,40,70,5.5,6.5,0,1800,well-drained
+Wheat,Standard,cereals,Loamy,450,900,10,25,50,80,6,7.5,1500,3000,well-drained
+Wheat,Standard,cereals,Sandy,400,900,10,25,50,80,6,7.5,1500,3000,well-drained
+Wheat,Standard,cereals,Clay,450,900,10,25,50,80,6,7.5,1500,3000,moderate
+Wheat,Hard Red,cereals,Sandy,400,900,10,25,50,80,6,7.5,1500,3000,well-drained
+Wheat,Soft Red,cereals,Clay,450,900,10,25,50,80,6,7.5,1500,3000,moderate
+Wheat,Durum,cereals,Peaty,450,900,10,25,50,80,6,7.5,1500,3000,well-drained
+Maize,H614,,,,,,,,,,,,,
+Maize,H624,,,,,,,,,,,,,
+Maize,H628,,,,,,,,,,,,,
+Maize,H6213,,,,,,,,,,,,,
+Maize,H512,,,,,,,,,,,,,
+Maize,KH500-33A,,,,,,,,,,,,,
+Maize,KH500-13A,,,,,,,,,,,,,
+Maize,Katumani (OPV),,,,,,,,,,,,,
+Maize,SC Sungura 301,,,,,,,,,,,,,
+Maize,DH04,,,,,,,,,,,,,
+Maize,WH507,,,,,,,,,,,,,
+Maize,WH403,,,,,,,,,,,,,
+Maize,Haraka WH101,,,,,,,,,,,,,
+Maize,SC Duma 43,,,,,,,,,,,,,
+Maize,DK 777,,,,,,,,,,,,,
+Maize,Duma 419,,,,,,,,,,,,,
+Maize,SC Punda Milia,,,,,,,,,,,,,
+Maize,Oba Super 8,,,,,,,,,,,,,
+Maize,VSL 2201,,,,,,,,,,,,,
+Maize,PAC 740,,,,,,,,,,,,,
+Maize,ADC 600-23A,,,,,,,,,,,,,
+Maize,RS5101,,,,,,,,,,,,,
+Maize,WI2109,,,,,,,,,,,,,
+Maize,DH08,,,,,,,,,,,,,
+Maize,H6506,,,,,,,,,,,,,
+Maize,PH 1,,,,,,,,,,,,,
+Maize,PH 4,,,,,,,,,,,,,
+Maize,Coast Composite,,,,,,,,,,,,,
+Maize,Katumani Composite B,,,,,,,,,,,,,
+Maize,DLC 1,,,,,,,,,,,,,
+Maize,KIONGOZI SHUPAVU WE 5120,,,,,,,,,,,,,
+Maize,DH01,,,,,,,,,,,,,
+Maize,DH02,,,,,,,,,,,,,
+Maize,DH03,,,,,,,,,,,,,
+Maize,PAN 15,,,,,,,,,,,,,
+Maize,DK 90-89,,,,,,,,,,,,,
+Maize,Pioneer 3812W,,,,,,,,,,,,,
+Maize,SY 594,,,,,,,,,,,,,
+Maize,KS 614,,,,,,,,,,,,,
+Maize,PAN 4M-19,,,,,,,,,,,,,
+Maize,30G19,,,,,,,,,,,,,

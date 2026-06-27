@@ -1,0 +1,89 @@
+crop_name,variety,category,soil_type,rainfall_min_mm,rainfall_max_mm,temperature_min_c,temperature_max_c,relative_humidity_min_percent,relative_humidity_max_percent,soil_ph_min,soil_ph_max,altitude_min_m,altitude_max_m,drainage_requirement
+amaranth,standard,vegetables,loamy,500.0,1000.0,20.0,30.0,60.0,85.0,6.0,7.5,0.0,2000.0,well-drained
+arrowroot,standard,root,clay loam,1200.0,2500.0,18.0,25.0,70.0,95.0,5.5,7.0,0.0,2200.0,poorly-drained
+arrowroot,standard,legumes,clay,1200.0,2500.0,18.0,25.0,70.0,95.0,5.5,7.0,0.0,2200.0,poorly-drained
+bambaranuts,standard,legumes,sandy,400.0,800.0,20.0,30.0,50.0,80.0,5.5,7.5,0.0,2000.0,well-drained
+banana,standard,fruits,loamy,1200.0,2500.0,20.0,30.0,70.0,95.0,5.5,7.0,0.0,2000.0,well-drained
+barley,standard,cereals,clay,400.0,900.0,10.0,25.0,50.0,80.0,6.0,8.0,1500.0,3000.0,well-drained
+barley,standard,cereals,silt,400.0,900.0,10.0,25.0,50.0,80.0,6.0,8.0,1500.0,3000.0,well-drained
+barley,standard,cereals,loamy,400.0,900.0,10.0,25.0,50.0,80.0,6.0,8.0,1500.0,3000.0,well-drained
+beetroot,detroit dark red,vegetables,sandy loam,400.0,800.0,15.0,25.0,60.0,85.0,6.0,7.0,1200.0,2500.0,well-drained
+cabbage,standard,vegetables,loamy,600.0,1200.0,15.0,20.0,70.0,90.0,6.0,6.5,1200.0,2500.0,well-drained
+capsicum,standard,vegetables,loamy,600.0,1200.0,18.0,30.0,60.0,85.0,6.0,7.0,0.0,2000.0,well-drained
+carrot,nairobi f1,vegetables,sandy loam,400.0,800.0,15.0,25.0,60.0,85.0,6.0,7.0,1500.0,2500.0,well-drained
+cassava,standard,root,sandy loam,500.0,1500.0,25.0,35.0,60.0,85.0,5.5,7.0,0.0,1800.0,well-drained
+coffee,arabica,cash crops,loamy,1000.0,2000.0,15.0,24.0,60.0,85.0,5.0,6.5,1200.0,2200.0,well-drained
+coffee,robusta,cash crops,clay loam,1200.0,2500.0,18.0,30.0,70.0,90.0,5.0,7.0,0.0,1500.0,well-drained
+coriander,standard,vegetables,loamy,500.0,900.0,15.0,30.0,60.0,85.0,6.0,7.5,0.0,2000.0,well-drained
+cotton,standard,cash crops,loamy,500.0,1200.0,18.0,32.0,50.0,80.0,5.5,7.5,0.0,1500.0,well-drained
+cotton,standard,cash crops,sandy,500.0,1200.0,18.0,32.0,50.0,80.0,5.5,7.5,0.0,1500.0,well-drained
+cotton,standard,cash crops,clay,500.0,1200.0,18.0,32.0,55.0,85.0,5.5,8.0,0.0,1500.0,moderate
+cotton,standard,cash crops,silt,500.0,1200.0,18.0,32.0,50.0,80.0,5.5,7.5,0.0,1500.0,well-drained
+cowpeas,standard,legumes,sandy loam,400.0,800.0,20.0,30.0,50.0,80.0,5.5,7.5,0.0,2000.0,well-drained
+garlic,standard,vegetables,loamy,400.0,900.0,12.0,25.0,60.0,80.0,6.0,7.5,1200.0,2500.0,well-drained
+greengram,standard,legumes,sandy loam,400.0,800.0,20.0,30.0,50.0,80.0,5.5,7.5,0.0,2000.0,well-drained
+groundnuts,standard,legumes,sandy loam,500.0,1000.0,20.0,30.0,50.0,85.0,5.5,7.5,0.0,1800.0,well-drained
+guava,standard,fruits,sandy loam,600.0,1200.0,18.0,30.0,55.0,85.0,5.0,7.5,0.0,2000.0,well-drained
+kale,standard,vegetables,loamy,500.0,1200.0,10.0,25.0,60.0,85.0,6.0,7.5,1200.0,2500.0,well-drained
+lemon,standard,fruits,loamy,800.0,1400.0,20.0,32.0,60.0,85.0,5.5,7.5,0.0,1800.0,well-drained
+lettuce,standard,vegetables,loamy,400.0,800.0,10.0,20.0,60.0,80.0,6.0,7.0,1200.0,2500.0,well-drained
+lime,standard,fruits,sandy loam,800.0,1500.0,20.0,32.0,60.0,85.0,5.0,7.5,0.0,1800.0,well-drained
+maize,sweet,cereals,sandy,600.0,1200.0,18.0,30.0,55.0,85.0,5.5,7.5,0.0,2200.0,well-drained
+maize,dent,cereals,clay,500.0,1100.0,18.0,32.0,50.0,85.0,5.0,7.5,0.0,2000.0,well-drained
+maize,dent,cereals,saline,500.0,900.0,18.0,32.0,45.0,80.0,6.0,8.2,0.0,1500.0,moderate
+maize,dent,cereals,loamy,500.0,1200.0,18.0,30.0,55.0,85.0,5.5,7.5,0.0,2400.0,well-drained
+maize,flint,cereals,silt,600.0,1200.0,18.0,30.0,55.0,85.0,5.5,7.5,0.0,2200.0,well-drained
+maize,standard,cereals,red soil,600.0,1200.0,18.0,30.0,55.0,85.0,5.5,7.0,0.0,2000.0,well-drained
+maize,sweet,cereals,clay,500.0,1200.0,18.0,32.0,50.0,85.0,5.5,7.5,0.0,2200.0,well-drained
+maize,dent,cereals,sandy,500.0,1200.0,18.0,32.0,50.0,85.0,5.5,7.5,0.0,2200.0,well-drained
+mango,standard,fruits,sandy loam,750.0,1500.0,24.0,35.0,50.0,80.0,5.5,7.5,0.0,1200.0,well-drained
+millet,standard,cereals,clay,500.0,900.0,20.0,35.0,50.0,80.0,5.0,7.5,0.0,2000.0,well-drained
+millet,standard,cereals,sandy,500.0,900.0,20.0,35.0,45.0,80.0,4.8,7.0,0.0,2000.0,well-drained
+millet,standard,cereals,loamy,500.0,900.0,20.0,35.0,50.0,80.0,5.0,7.5,0.0,2000.0,well-drained
+millet,standard,cereals,silt,500.0,900.0,20.0,35.0,50.0,80.0,5.0,7.5,0.0,2000.0,well-drained
+onion,standard,vegetables,loamy,500.0,1000.0,15.0,25.0,60.0,85.0,5.5,7.0,0.0,2000.0,well-drained
+orange,standard,fruits,loamy,800.0,1400.0,20.0,33.0,60.0,85.0,5.5,7.5,0.0,1800.0,well-drained
+passionfruit,standard,fruits,loamy,900.0,1500.0,18.0,30.0,60.0,85.0,5.5,7.5,0.0,2000.0,well-drained
+pawpaw,standard,fruits,loamy,1000.0,2000.0,20.0,35.0,60.0,85.0,5.5,7.5,0.0,1500.0,well-drained
+pigeonpeas,standard,legumes,sandy loam,400.0,900.0,20.0,32.0,50.0,85.0,5.5,7.5,0.0,2000.0,well-drained
+pineapple,standard,fruits,sandy loam,1000.0,1500.0,18.0,32.0,60.0,85.0,4.5,6.5,0.0,1500.0,well-drained
+potato,standard,vegetables,loamy,500.0,1200.0,15.0,25.0,60.0,90.0,5.0,6.5,1200.0,3000.0,well-drained
+pumpkin,standard,vegetables,loamy,600.0,1200.0,18.0,30.0,60.0,85.0,6.0,7.5,0.0,2000.0,well-drained
+pyrethrum,standard,cash crops,loamy,1000.0,2000.0,15.0,22.0,70.0,90.0,5.5,6.5,1800.0,2800.0,well-drained
+pyrethrum,standard,cash crops,loamy,1000.0,2000.0,12.0,22.0,70.0,90.0,5.5,6.5,1800.0,2800.0,well-drained
+rice,standard,cereals,alluvial,900.0,2500.0,20.0,40.0,60.0,90.0,5.0,8.0,0.0,2500.0,irrigated
+rice,standard,cereals,loamy,900.0,2500.0,20.0,40.0,60.0,90.0,5.0,8.0,0.0,2500.0,irrigated
+rice,standard,cereals,clay,900.0,2500.0,20.0,40.0,60.0,90.0,5.0,8.0,0.0,2500.0,irrigated
+rice,standard,cereals,silt,900.0,2500.0,20.0,40.0,60.0,90.0,5.0,8.0,0.0,2500.0,irrigated
+rice,jasmine,cereals,saline,900.0,2500.0,20.0,40.0,60.0,90.0,5.0,8.0,0.0,2500.0,irrigated
+rice,arborio,cereals,clay,900.0,2500.0,20.0,40.0,60.0,90.0,5.0,8.0,0.0,2500.0,irrigated
+rice,basmati,cereals,clay,900.0,2500.0,20.0,40.0,60.0,90.0,5.0,8.0,0.0,2500.0,irrigated
+soybeans,standard,legumes,loamy,500.0,1000.0,20.0,30.0,60.0,85.0,5.5,7.0,0.0,2000.0,well-drained
+soybeans,standard,legumes,loamy,450.0,1000.0,20.0,30.0,60.0,85.0,5.5,7.0,0.0,2000.0,well-drained
+spinach,standard,vegetables,loamy,500.0,1000.0,10.0,25.0,60.0,85.0,6.0,7.5,1200.0,2500.0,well-drained
+sugarcane,standard,sugar crops,loamy,1500.0,2500.0,21.0,30.0,60.0,90.0,6.0,7.5,0.0,2000.0,well-drained
+sugarcane,standard,sugar crops,black cotton soil,1500.0,2500.0,21.0,30.0,60.0,90.0,6.0,8.0,0.0,2000.0,well-drained
+sugarcane,standard,sugar crops,red loam,1500.0,2500.0,21.0,30.0,60.0,90.0,6.0,8.0,0.0,2000.0,well-drained
+sugarcane,standard,sugar crops,brown loam,1500.0,2500.0,21.0,30.0,60.0,90.0,6.0,8.0,0.0,2000.0,well-drained
+sugarcane,standard,sugar crops,clay loam,1500.0,2500.0,21.0,30.0,60.0,90.0,6.0,8.0,0.0,2000.0,well-drained
+sugarcane,co 86032,sugar crops,clay,1200.0,2500.0,20.0,32.0,60.0,85.0,6.0,8.0,0.0,2000.0,well-drained
+sugarcane,co 0238,sugar crops,silt,1200.0,2500.0,20.0,32.0,60.0,85.0,6.0,8.0,0.0,2000.0,well-drained
+sugarcane,co 99004,sugar crops,saline,1200.0,2500.0,20.0,32.0,55.0,85.0,6.5,8.5,0.0,2000.0,moderate
+sugarcane,standard,sugar crops,sandy,1200.0,2500.0,20.0,32.0,55.0,85.0,6.0,8.0,0.0,2000.0,well-drained
+sweetpotato,standard,root,loamy,500.0,1200.0,18.0,30.0,60.0,85.0,5.5,6.5,0.0,2500.0,well-drained
+tea,standard,cash crops,acidic loamy,1200.0,2500.0,18.0,25.0,70.0,90.0,4.5,5.5,1500.0,2500.0,well-drained
+tea,standard,cash crops,acidic loamy,1200.0,2500.0,15.0,25.0,70.0,90.0,4.5,5.5,1500.0,2500.0,well-drained
+thinai(foxtail millet),standard,cereals,alluvial,500.0,900.0,20.0,30.0,40.0,75.0,5.5,7.0,0.0,2000.0,well-drained
+thinai(foxtail millet),standard,cereals,loamy,500.0,900.0,20.0,30.0,40.0,75.0,5.5,7.0,0.0,2000.0,well-drained
+tomato,standard,vegetables,loamy,500.0,1200.0,18.0,30.0,60.0,85.0,5.5,7.5,0.0,2000.0,well-drained
+tomato,cherry,vegetables,sandy loam,500.0,1200.0,18.0,30.0,60.0,85.0,5.5,7.5,0.0,2000.0,well-drained
+tomato,roma,vegetables,loamy,500.0,1200.0,18.0,30.0,60.0,85.0,5.5,7.5,0.0,2000.0,well-drained
+tomato,beefsteak,vegetables,loamy,500.0,1200.0,18.0,30.0,60.0,85.0,5.5,7.5,0.0,2000.0,well-drained
+treetomato,standard,fruits,loamy,800.0,1500.0,15.0,25.0,60.0,85.0,5.5,7.0,1200.0,3000.0,well-drained
+varagu(kodo millet),standard,cereals,clay,400.0,900.0,25.0,35.0,40.0,70.0,5.5,6.5,0.0,1800.0,well-drained
+wheat,standard,cereals,loamy,450.0,900.0,10.0,25.0,50.0,80.0,6.0,7.5,1500.0,3000.0,well-drained
+wheat,standard,cereals,sandy,400.0,900.0,10.0,25.0,50.0,80.0,6.0,7.5,1500.0,3000.0,well-drained
+wheat,standard,cereals,clay,450.0,900.0,10.0,25.0,50.0,80.0,6.0,7.5,1500.0,3000.0,moderate
+wheat,hard red,cereals,sandy,400.0,900.0,10.0,25.0,50.0,80.0,6.0,7.5,1500.0,3000.0,well-drained
+wheat,soft red,cereals,clay,450.0,900.0,10.0,25.0,50.0,80.0,6.0,7.5,1500.0,3000.0,moderate
+wheat,durum,cereals,peaty,450.0,900.0,10.0,25.0,50.0,80.0,6.0,7.5,1500.0,3000.0,well-drained

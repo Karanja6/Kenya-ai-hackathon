@@ -1,0 +1,20 @@
+cd "C:\Users\PROBOOK\Desktop\Shamba smart\Crop system\ml-service"
+
+python -m uvicorn app:app --reload --port 5000
+
+cd "C:\Users\PROBOOK\Desktop\Shamba smart\Crop system\api"
+
+node server.js
+
+cd "C:\Users\PROBOOK\Desktop\Shamba smart\Shamba Smart"
+
+npm install
+npm run dev
+
+Email: marynjeri.expert@gmail.com
+Password: Expert123
+Login As: Expert
+
+OPENROUTER_MODEL=deepseek/deepseek-chat
+OPENROUTER_MODEL=google/gemma-3-27b-it
+OPENROUTER_FALLBACK_MODEL=google/gemma-3-27b-it

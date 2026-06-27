@@ -1,0 +1,37 @@
+crop_name,stage,min_days,max_days,description,management_action,water_min_mm,water_max_mm,nitrogen_min_kg_ha,nitrogen_max_kg_ha,phosphorus_min_kg_ha,phosphorus_max_kg_ha,potassium_min_kg_ha,potassium_max_kg_ha,weeding_intensity,key_risks
+maize,germination,0,10,Seeds germinate and emerge from soil,Ensure adequate soil moisture for germination,20,30,10,20,15,25,10,15,LOW,Poor germination due to dry soil or seed rot
+maize,seedling,11,25,Seedlings establish root system and first leaves,Apply starter fertilizer and control early weeds,25,35,20,30,20,30,15,20,HIGH,Damping off; cutworm damage; weed competition
+maize,vegetative,26,55,Rapid leaf and stem growth; canopy development,Top-dress nitrogen and weed aggressively,35,50,40,60,25,35,30,40,HIGH,Nutrient deficiency; gray leaf spot; army worm
+maize,tasseling,56,70,Tassels emerge; pollination begins,Monitor for pests; maintain soil moisture,40,55,30,40,10,15,25,35,MEDIUM,Maize streak virus; aphid pressure; drought stress
+maize,silking,71,90,Silks emerge and are fertilised by pollen,Maintain consistent irrigation; scout for fall armyworm,45,60,20,30,5,10,20,30,LOW,Fall armyworm; drought; heat stress during pollination
+maize,grain filling,91,120,Kernels develop and fill with starch,Reduce irrigation gradually; monitor for ear rots,30,45,10,15,5,8,15,20,LOW,Ear rot; aflatoxin risk in dry spells
+maize,maturity,121,140,Grain reaches physiological maturity and dries,Prepare for harvest; check moisture content,15,25,5,10,0,5,5,10,NONE,Lodging; bird damage; delayed harvest losses
+beans,germination,0,7,Seeds imbibe water and radicle emerges,Ensure uniform seed placement and soil moisture,15,25,5,10,10,18,8,12,LOW,Seed rot; bean fly damage
+beans,seedling,8,20,First true leaves emerge; root nodules begin to form,Inoculate seed with Rhizobium; control weeds,20,30,10,20,15,25,10,18,HIGH,Damping off; weed smothering; bean fly
+beans,vegetative,21,40,Rapid leaf growth; nitrogen fixation active,Weed control; scout for aphids and thrips,25,40,15,25,15,22,15,22,HIGH,Angular leaf spot; aphids; nutrient deficiency
+beans,flowering,41,60,Flowers appear; critical for pod set,Avoid water stress; do not spray during open bloom,30,45,10,15,8,12,18,25,MEDIUM,Bean rust; flower drop from heat or water stress
+beans,pod filling,61,80,Pods elongate and seeds develop,Maintain soil moisture; scout for pod borers,30,45,8,12,5,8,15,20,LOW,Bean rust; anthracnose; pod borer
+beans,maturity,81,95,Pods dry and seeds harden,Reduce irrigation; prepare for harvest when 90% pods dry,10,20,0,5,0,5,5,10,NONE,Mould from delayed harvest; pod shattering
+tomato,germination,0,10,Seeds germinate in seedbed or tray,Maintain nursery hygiene; water gently twice daily,20,30,10,15,12,20,10,15,LOW,Damping off; fungal seedling blight
+tomato,seedling,11,30,Seedlings establish in nursery,Harden seedlings before transplanting; fertilize lightly,25,35,20,30,20,28,15,22,HIGH,Damping off; bacterial canker; aphids
+tomato,transplanting,31,45,Seedlings moved to field and establish,Water at transplant; apply phosphorus starter,30,40,25,35,25,35,20,28,HIGH,Transplant shock; cutworm; early blight
+tomato,vegetative,46,70,Rapid stem and leaf growth,Train plants; tie to stakes; apply balanced fertilizer,35,50,40,60,20,28,30,40,HIGH,Early blight; bacterial wilt; whitefly
+tomato,flowering,71,90,Flowers appear and fruit sets,Maintain consistent irrigation; avoid N excess,40,55,30,40,12,18,30,40,MEDIUM,Blossom end rot; late blight; flower drop
+tomato,fruiting,91,120,Fruits develop and ripen,Reduce N; increase K; manage pests closely,35,50,15,20,8,12,35,45,LOW,Late blight; fruit borer; Tuta absoluta
+potato,germination,0,15,Tubers sprout and emerge,Ensure loose well-drained soil; plant at correct depth,20,30,10,15,15,22,12,18,LOW,Seed-borne blight; wireworm
+potato,vegetative,16,45,Haulm and leaf growth; stolon initiation,Apply phosphorus and potassium; weed aggressively,30,45,40,60,25,35,30,40,HIGH,Early blight; aphids; Colorado beetle
+potato,tuber initiation,46,70,Tubers begin to form,Maintain even soil moisture; hill up plants,40,60,30,40,15,20,40,55,MEDIUM,Late blight; moisture fluctuation causing hollow heart
+potato,tuber bulking,71,100,Rapid tuber weight accumulation,Optimise irrigation; scout for late blight weekly,40,60,15,20,8,12,40,55,LOW,Late blight; bacterial soft rot
+potato,maturity,101,120,Haulm yellows; skins set,Reduce irrigation 2 weeks before harvest; check skins,15,25,5,8,0,5,10,15,NONE,Late blight; bruising at harvest
+cabbage,germination,0,10,Seeds germinate in nursery,Maintain nursery moisture; thin to 2 cm spacing,15,25,8,12,10,18,8,12,LOW,Damping off; fungal rot
+cabbage,seedling,11,30,Seedlings grow in nursery to transplant size,Water twice daily; apply starter fertilizer,20,30,15,22,15,22,12,18,HIGH,Cutworm; cabbage aphid
+cabbage,transplanting,31,45,Transplant to field; establishment,Water in well; apply phosphorus,25,35,20,30,20,28,15,22,HIGH,Transplant shock; diamondback moth
+cabbage,vegetative,46,70,Head formation begins; leaf wrapping,Apply nitrogen side-dress; scout for caterpillars,30,45,40,55,15,20,25,35,HIGH,Diamondback moth; black rot; aphids
+cabbage,heading,71,100,Tight head forms; rapid weight gain,Maintain moisture; control thrips,30,45,20,28,8,12,25,35,MEDIUM,Downy mildew; black rot; splitting from excess water
+cabbage,maturity,101,120,Head is firm and ready for harvest,Reduce irrigation; harvest before splitting,15,20,5,8,0,5,10,15,NONE,Head splitting; post-harvest soft rot
+wheat,germination,0,10,Seeds germinate and coleoptile emerges,Ensure seed-soil contact; correct seeding depth,20,30,10,15,12,18,10,15,LOW,Poor stand from dry seed bed; bird damage
+wheat,tillering,11,40,Primary shoots produce side tillers,Apply nitrogen to boost tiller count,25,40,40,55,20,28,25,35,HIGH,Aphids; yellow rust; wheat streak mosaic
+wheat,stem extension,41,65,Stems elongate and internodes develop,Scout for stem rust; apply foliar nutrition,30,45,30,40,10,15,20,28,MEDIUM,Stem rust; powdery mildew; lodging risk
+wheat,heading,66,85,Spikes (heads) fully emerge,Protect heads from rust and blight,35,50,20,28,5,8,20,28,LOW,Head blight (Fusarium); aphids; bird pressure
+wheat,grain filling,86,105,Grains fill with starch,Maintain foliar health; reduce irrigation slightly,25,40,10,15,0,5,15,20,NONE,Grain shrivelling from heat; pre-harvest sprouting
+wheat,maturity,106,125,Grain reaches physiological maturity,Prepare combine; harvest at correct moisture,10,20,0,5,0,5,5,10,NONE,Lodging; pre-harvest sprouting; bird damage

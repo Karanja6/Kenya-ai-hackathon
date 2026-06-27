@@ -1,0 +1,689 @@
+crop_name,variety,soil_type,stage,stage_order,min_days,max_days,stage_applicability,water_min_mm,water_max_mm,weeding_intensity,nitrogen_min_kg_ha,nitrogen_max_kg_ha,phosphorus_min_kg_ha,phosphorus_max_kg_ha,potassium_min_kg_ha,potassium_max_kg_ha,nutrient_focus,temperature_min_c,temperature_max_c,soil_ph_min,soil_ph_max,humidity_min_percent,humidity_max_percent,key_risks,management_action
+maize,sweet,sandy,planting,1,0,3,applicable,10,20,high,5,10,10,20,5,10,root_establishment,18,30,5.5,7.5,55,85,poor_emergence,ensure_proper_seed_placement
+maize,sweet,sandy,germination,2,4,10,applicable,20,40,medium,5,10,15,25,5,10,root_development,18,30,5.5,7.5,55,85,seed_rot,maintain_soil_moisture
+maize,sweet,sandy,seedling,3,11,20,applicable,30,60,high,20,40,15,25,10,20,leaf_development,18,30,5.5,7.5,55,85,weed_competition,early_weeding
+maize,sweet,sandy,vegetative,4,21,50,applicable,60,120,high,60,120,20,40,20,40,rapid_growth,18,30,5.5,7.5,55,85,nutrient_deficiency,apply_nitrogen_fertilizer
+maize,sweet,sandy,flowering,5,51,65,applicable,80,150,medium,40,80,20,40,40,80,reproductive_growth,18,30,5.5,7.5,55,85,heat_stress,maintain_irrigation
+maize,sweet,sandy,fruit_set_or_grain_fill,6,66,90,applicable,60,120,medium,30,60,15,30,50,100,grain_filling,18,30,5.5,7.5,55,85,drought_stress,ensure_water_supply
+maize,sweet,sandy,maturity,7,91,110,applicable,20,40,low,10,20,10,20,20,40,hardening,18,30,5.5,7.5,55,85,lodging,reduce_irrigation
+maize,sweet,sandy,harvest_ready,8,111,120,applicable,10,20,low,5,10,5,10,10,20,final_quality,18,30,5.5,7.5,55,85,post_harvest_loss,harvest_on_time
+maize,dent,clay,planting,1,0,3,applicable,10,20,high,5,10,10,20,5,10,root_establishment,18,32,5,7.5,50,85,poor_germination,ensure_good_seedbed
+maize,dent,clay,germination,2,4,10,applicable,20,40,medium,5,10,15,25,5,10,root_development,18,32,5,7.5,50,85,waterlogging,improve_drainage
+maize,dent,clay,seedling,3,11,20,applicable,30,60,high,20,40,15,25,10,20,leaf_development,18,32,5,7.5,50,85,weed_pressure,mechanical_weeding
+maize,dent,clay,vegetative,4,21,50,applicable,60,120,high,60,120,20,40,20,40,rapid_growth,18,32,5,7.5,50,85,nitrogen_deficiency,apply_top_dressing
+maize,dent,clay,flowering,5,51,65,applicable,80,150,medium,40,80,20,40,40,80,reproductive_growth,18,32,5,7.5,50,85,heat_stress,irrigate_consistently
+maize,dent,clay,fruit_set_or_grain_fill,6,66,90,applicable,60,120,medium,30,60,15,30,50,100,grain_filling,18,32,5,7.5,50,85,drought,maintain_moisture
+maize,dent,clay,maturity,7,91,110,applicable,20,40,low,10,20,10,20,20,40,hardening,18,32,5,7.5,50,85,lodging,reduce_water
+maize,dent,clay,harvest_ready,8,111,120,applicable,10,20,low,5,10,5,10,10,20,final_quality,18,32,5,7.5,50,85,grain_loss,harvest_promptly
+cassava,standard,sandy_loam,planting,1,0,7,applicable,20,40,high,5,10,10,20,10,20,root_initiation,25,35,5.5,7,60,85,poor_rooting,use_healthy_cuttings
+cassava,standard,sandy_loam,germination,2,8,20,not_applicable,20,40,medium,5,10,15,25,10,20,root_development,25,35,5.5,7,60,85,rot,ensure_drainage
+cassava,standard,sandy_loam,seedling,3,21,40,applicable,30,60,high,20,40,20,30,20,40,shoot_growth,25,35,5.5,7,60,85,weed_competition,weed_regularly
+cassava,standard,sandy_loam,vegetative,4,41,120,applicable,60,120,high,50,100,20,40,40,80,leaf_growth,25,35,5.5,7,60,85,nutrient_deficiency,apply_fertilizer
+cassava,standard,sandy_loam,flowering,5,121,150,not_applicable,40,80,medium,30,60,20,40,40,80,transition,25,35,5.5,7,60,85,stress,maintain_conditions
+cassava,standard,sandy_loam,fruit_set_or_grain_fill,6,151,240,applicable,60,120,medium,30,60,20,40,60,120,tuber_bulking,25,35,5.5,7,60,85,poor_tuber,maintain_moisture
+cassava,standard,sandy_loam,maturity,7,241,300,applicable,20,40,low,10,20,10,20,40,80,root_maturation,25,35,5.5,7,60,85,overmaturity,monitor_crop
+cassava,standard,sandy_loam,harvest_ready,8,301,365,applicable,10,20,low,5,10,5,10,20,40,harvest_quality,25,35,5.5,7,60,85,post_harvest_loss,harvest_on_time
+cassava,standard,Sandy Loam,planting,1,0,7,applicable,20,40,high,10,20,20,40,10,20,root_development,25,35,5.5,7,60,85,poor_establishment,ensure_proper_spacing
+cassava,standard,Sandy Loam,germination,2,8,21,applicable,40,80,medium,10,20,30,50,10,20,root_growth,25,35,5.5,7,60,85,poor_emergence,maintain_soil_moisture
+cassava,standard,Sandy Loam,seedling,3,22,45,applicable,60,100,high,30,60,20,40,20,40,leaf_development,25,35,5.5,7,60,85,pest_damage,apply_protection_measures
+cassava,standard,Sandy Loam,vegetative,4,46,180,applicable,150,300,high,80,150,30,60,50,100,rapid_growth,25,35,5.5,7,60,85,nutrient_deficiency,apply_nitrogen_fertilizer
+cassava,standard,Sandy Loam,flowering,5,181,240,not_applicable,100,200,low,40,80,20,40,60,120,reproductive_support,25,35,5.5,7,60,85,stress_conditions,monitor_crop
+cassava,standard,Sandy Loam,fruit_set_or_grain_fill,6,241,300,not_applicable,100,200,low,30,60,20,40,70,140,root_bulking,25,35,5.5,7,60,85,drought_stress,maintain_moisture
+cassava,standard,Sandy Loam,maturity,7,301,360,applicable,50,100,low,10,30,10,20,20,50,final_root_development,25,35,5.5,7,60,85,root_rot,reduce_irrigation
+cassava,standard,Sandy Loam,harvest_ready,8,361,420,applicable,20,40,low,0,10,0,10,0,10,drying,25,35,5.5,7,60,85,post_harvest_loss,harvest_on_time
+sweet_potato,standard,Loamy,planting,1,0,5,applicable,15,30,high,10,20,20,40,10,20,root_development,18,30,5.5,6.5,60,85,poor_establishment,ensure_proper_spacing
+sweet_potato,standard,Loamy,germination,2,6,14,applicable,30,60,medium,10,20,30,50,10,20,root_growth,18,30,5.5,6.5,60,85,poor_emergence,maintain_soil_moisture
+sweet_potato,standard,Loamy,seedling,3,15,30,applicable,50,80,high,30,60,20,40,20,40,leaf_development,18,30,5.5,6.5,60,85,pest_damage,apply_protection_measures
+sweet_potato,standard,Loamy,vegetative,4,31,70,applicable,100,180,high,60,120,30,60,50,100,rapid_growth,18,30,5.5,6.5,60,85,nutrient_deficiency,apply_nitrogen_fertilizer
+sweet_potato,standard,Loamy,flowering,5,71,90,not_applicable,80,150,medium,40,80,20,40,60,120,reproductive_support,18,30,5.5,6.5,60,85,stress_conditions,monitor_crop
+sweet_potato,standard,Loamy,fruit_set_or_grain_fill,6,91,120,not_applicable,80,150,medium,30,60,20,40,70,140,tuber_development,18,30,5.5,6.5,60,85,drought_stress,maintain_moisture
+sweet_potato,standard,Loamy,maturity,7,121,140,applicable,40,80,low,10,30,10,20,20,50,final_tuber_development,18,30,5.5,6.5,60,85,rot,reduce_irrigation
+sweet_potato,standard,Loamy,harvest_ready,8,141,160,applicable,20,40,low,0,10,0,10,0,10,drying,18,30,5.5,6.5,60,85,post_harvest_loss,harvest_on_time
+arrowroot,standard,Clay Loam,planting,1,0,7,applicable,30,60,high,10,20,20,40,10,20,root_development,18,25,5.5,7,70,95,poor_establishment,ensure_proper_spacing
+arrowroot,standard,Clay Loam,germination,2,8,21,applicable,60,120,medium,10,20,30,50,10,20,root_growth,18,25,5.5,7,70,95,poor_emergence,maintain_soil_moisture
+arrowroot,standard,Clay Loam,seedling,3,22,45,applicable,100,180,high,30,60,20,40,20,40,leaf_development,18,25,5.5,7,70,95,pest_damage,apply_protection_measures
+arrowroot,standard,Clay Loam,vegetative,4,46,150,applicable,200,400,high,60,120,30,60,50,100,rapid_growth,18,25,5.5,7,70,95,nutrient_deficiency,apply_nitrogen_fertilizer
+arrowroot,standard,Clay Loam,flowering,5,151,200,not_applicable,150,300,medium,40,80,20,40,60,120,reproductive_support,18,25,5.5,7,70,95,stress_conditions,monitor_crop
+arrowroot,standard,Clay Loam,fruit_set_or_grain_fill,6,201,250,not_applicable,150,300,medium,30,60,20,40,70,140,rhizome_development,18,25,5.5,7,70,95,drought_stress,maintain_moisture
+arrowroot,standard,Clay Loam,maturity,7,251,300,applicable,80,150,low,10,30,10,20,20,50,final_rhizome_development,18,25,5.5,7,70,95,rot,reduce_irrigation
+arrowroot,standard,Clay Loam,harvest_ready,8,301,360,applicable,40,80,low,0,10,0,10,0,10,drying,18,25,5.5,7,70,95,post_harvest_loss,harvest_on_time
+banana,standard,Loamy,planting,1,0,7,applicable,30,60,high,20,40,20,40,20,40,root_establishment,20,30,5.5,7,70,95,poor_establishment,ensure_proper_spacing
+banana,standard,Loamy,germination,2,8,21,not_applicable,40,80,medium,20,40,30,60,20,40,root_growth,20,30,5.5,7,70,95,poor_emergence,maintain_soil_moisture
+banana,standard,Loamy,seedling,3,22,60,applicable,60,120,high,40,80,30,60,30,60,leaf_development,20,30,5.5,7,70,95,pest_damage,apply_protection_measures
+banana,standard,Loamy,vegetative,4,61,180,applicable,200,400,high,100,200,40,80,80,150,rapid_growth,20,30,5.5,7,70,95,nutrient_deficiency,apply_nitrogen_fertilizer
+banana,standard,Loamy,flowering,5,181,240,applicable,250,500,medium,60,120,40,80,120,200,reproductive_support,20,30,5.5,7,70,95,water_stress,ensure_irrigation
+banana,standard,Loamy,fruit_set_or_grain_fill,6,241,330,applicable,200,400,medium,50,100,30,60,150,250,fruit_development,20,30,5.5,7,70,95,drought_stress,maintain_moisture
+banana,standard,Loamy,maturity,7,331,390,applicable,100,200,low,20,40,20,40,60,120,fruit_maturation,20,30,5.5,7,70,95,fruit_cracking,reduce_irrigation
+banana,standard,Loamy,harvest_ready,8,391,420,applicable,50,100,low,0,20,0,20,0,20,harvest_preparation,20,30,5.5,7,70,95,post_harvest_loss,harvest_on_time
+mango,standard,Sandy Loam,planting,1,0,7,applicable,20,40,high,10,20,20,40,10,20,root_establishment,24,35,5.5,7.5,50,80,poor_establishment,ensure_proper_spacing
+mango,standard,Sandy Loam,germination,2,8,21,not_applicable,30,60,medium,10,20,30,60,10,20,root_growth,24,35,5.5,7.5,50,80,poor_emergence,maintain_soil_moisture
+mango,standard,Sandy Loam,seedling,3,22,60,applicable,40,80,high,20,40,20,40,20,40,leaf_development,24,35,5.5,7.5,50,80,pest_damage,apply_protection_measures
+mango,standard,Sandy Loam,vegetative,4,61,180,applicable,100,200,high,60,120,30,60,50,100,rapid_growth,24,35,5.5,7.5,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+mango,standard,Sandy Loam,flowering,5,181,240,applicable,120,240,medium,40,80,20,40,80,150,reproductive_support,24,35,5.5,7.5,50,80,flower_drop,ensure_irrigation
+mango,standard,Sandy Loam,fruit_set_or_grain_fill,6,241,300,applicable,100,200,medium,30,60,20,40,100,180,fruit_development,24,35,5.5,7.5,50,80,drought_stress,maintain_moisture
+mango,standard,Sandy Loam,maturity,7,301,330,applicable,60,120,low,20,40,10,20,40,80,fruit_maturation,24,35,5.5,7.5,50,80,fruit_drop,reduce_irrigation
+mango,standard,Sandy Loam,harvest_ready,8,331,360,applicable,30,60,low,0,20,0,20,0,20,harvest_preparation,24,35,5.5,7.5,50,80,post_harvest_loss,harvest_on_time
+pineapple,standard,Sandy Loam,planting,1,0,7,applicable,20,40,high,10,20,20,40,10,20,root_establishment,18,32,4.5,6.5,60,85,poor_establishment,ensure_proper_spacing
+pineapple,standard,Sandy Loam,germination,2,8,21,not_applicable,30,60,medium,10,20,30,60,10,20,root_growth,18,32,4.5,6.5,60,85,poor_emergence,maintain_soil_moisture
+pineapple,standard,Sandy Loam,seedling,3,22,60,applicable,40,80,high,20,40,20,40,20,40,leaf_development,18,32,4.5,6.5,60,85,pest_damage,apply_protection_measures
+pineapple,standard,Sandy Loam,vegetative,4,61,180,applicable,120,240,high,60,120,30,60,50,100,rapid_growth,18,32,4.5,6.5,60,85,nutrient_deficiency,apply_nitrogen_fertilizer
+pineapple,standard,Sandy Loam,flowering,5,181,240,applicable,150,300,medium,40,80,20,40,80,150,reproductive_support,18,32,4.5,6.5,60,85,flowering_delay,ensure_irrigation
+pineapple,standard,Sandy Loam,fruit_set_or_grain_fill,6,241,300,applicable,120,240,medium,30,60,20,40,100,180,fruit_development,18,32,4.5,6.5,60,85,drought_stress,maintain_moisture
+pineapple,standard,Sandy Loam,maturity,7,301,360,applicable,60,120,low,20,40,10,20,40,80,fruit_maturation,18,32,4.5,6.5,60,85,fruit_rot,reduce_irrigation
+pineapple,standard,Sandy Loam,harvest_ready,8,361,390,applicable,30,60,low,0,20,0,20,0,20,harvest_preparation,18,32,4.5,6.5,60,85,post_harvest_loss,harvest_on_time
+potato,standard,Loamy,planting,1,0,5,applicable,15,30,high,20,40,30,60,20,40,root_establishment,15,25,5,6.5,60,90,poor_establishment,ensure_proper_spacing
+potato,standard,Loamy,germination,2,6,14,applicable,30,60,medium,20,40,40,80,20,40,root_growth,15,25,5,6.5,60,90,poor_emergence,maintain_soil_moisture
+potato,standard,Loamy,seedling,3,15,30,applicable,50,80,high,40,80,30,60,40,80,leaf_development,15,25,5,6.5,60,90,pest_damage,apply_protection_measures
+potato,standard,Loamy,vegetative,4,31,60,applicable,100,180,high,100,180,40,80,80,150,rapid_growth,15,25,5,6.5,60,90,nutrient_deficiency,apply_nitrogen_fertilizer
+potato,standard,Loamy,flowering,5,61,80,applicable,120,200,medium,60,120,30,60,100,180,reproductive_support,15,25,5,6.5,60,90,heat_stress,ensure_irrigation
+potato,standard,Loamy,fruit_set_or_grain_fill,6,81,100,applicable,100,180,medium,40,80,20,40,120,200,tuber_development,15,25,5,6.5,60,90,drought_stress,maintain_moisture
+potato,standard,Loamy,maturity,7,101,120,applicable,60,120,low,20,40,10,20,60,120,tuber_maturation,15,25,5,6.5,60,90,rot,reduce_irrigation
+potato,standard,Loamy,harvest_ready,8,121,140,applicable,30,60,low,0,20,0,20,0,20,harvest_preparation,15,25,5,6.5,60,90,post_harvest_loss,harvest_on_time
+arrowroot,standard,Clay,planting,1,0,7,applicable,30,60,high,10,20,20,40,10,20,root_establishment,18,25,5.5,7,70,95,poor_establishment,ensure_proper_spacing
+arrowroot,standard,Clay,germination,2,8,21,applicable,60,120,medium,10,20,30,60,10,20,root_growth,18,25,5.5,7,70,95,poor_emergence,maintain_soil_moisture
+arrowroot,standard,Clay,seedling,3,22,45,applicable,100,180,high,30,60,20,40,20,40,leaf_development,18,25,5.5,7,70,95,pest_damage,apply_protection_measures
+arrowroot,standard,Clay,vegetative,4,46,150,applicable,200,400,high,60,120,30,60,50,100,rapid_growth,18,25,5.5,7,70,95,nutrient_deficiency,apply_nitrogen_fertilizer
+arrowroot,standard,Clay,flowering,5,151,200,not_applicable,150,300,medium,40,80,20,40,60,120,reproductive_support,18,25,5.5,7,70,95,stress_conditions,monitor_crop
+arrowroot,standard,Clay,fruit_set_or_grain_fill,6,201,250,not_applicable,150,300,medium,30,60,20,40,70,140,rhizome_development,18,25,5.5,7,70,95,drought_stress,maintain_moisture
+arrowroot,standard,Clay,maturity,7,251,300,applicable,80,150,low,10,30,10,20,20,50,final_rhizome_development,18,25,5.5,7,70,95,rot,reduce_irrigation
+arrowroot,standard,Clay,harvest_ready,8,301,360,applicable,40,80,low,0,10,0,10,0,10,harvest_preparation,18,25,5.5,7,70,95,post_harvest_loss,harvest_on_time
+beetroot,detroit_dark_red,Sandy Loam,planting,1,0,5,applicable,15,30,high,20,40,30,60,20,40,root_establishment,15,25,6,7,60,85,poor_establishment,ensure_proper_spacing
+beetroot,detroit_dark_red,Sandy Loam,germination,2,6,10,applicable,30,60,medium,20,40,40,80,20,40,root_growth,15,25,6,7,60,85,poor_emergence,maintain_soil_moisture
+beetroot,detroit_dark_red,Sandy Loam,seedling,3,11,25,applicable,40,80,high,40,80,30,60,40,80,leaf_development,15,25,6,7,60,85,pest_damage,apply_protection_measures
+beetroot,detroit_dark_red,Sandy Loam,vegetative,4,26,50,applicable,80,150,high,80,120,40,80,80,150,root_bulking,15,25,6,7,60,85,nutrient_deficiency,apply_nitrogen_fertilizer
+beetroot,detroit_dark_red,Sandy Loam,flowering,5,51,70,not_applicable,100,180,medium,40,80,20,40,80,120,reproductive_support,15,25,6,7,60,85,bolting,monitor_crop
+beetroot,detroit_dark_red,Sandy Loam,fruit_set_or_grain_fill,6,71,90,not_applicable,80,150,medium,30,60,20,40,100,150,root_development,15,25,6,7,60,85,drought_stress,maintain_moisture
+beetroot,detroit_dark_red,Sandy Loam,maturity,7,91,110,applicable,40,80,low,20,40,10,20,40,80,root_maturation,15,25,6,7,60,85,cracking,reduce_irrigation
+beetroot,detroit_dark_red,Sandy Loam,harvest_ready,8,111,120,applicable,20,40,low,0,20,0,20,0,20,harvest_preparation,15,25,6,7,60,85,post_harvest_loss,harvest_on_time
+tomato,standard,Loamy,planting,1,0,7,applicable,20,40,high,20,40,30,60,20,40,root_establishment,18,30,5.5,7.5,60,85,poor_establishment,ensure_proper_spacing
+tomato,standard,Loamy,germination,2,8,14,applicable,30,60,medium,20,40,40,80,20,40,root_growth,18,30,5.5,7.5,60,85,poor_emergence,maintain_soil_moisture
+tomato,standard,Loamy,seedling,3,15,30,applicable,40,80,high,40,80,30,60,40,80,leaf_development,18,30,5.5,7.5,60,85,pest_damage,apply_protection_measures
+tomato,standard,Loamy,vegetative,4,31,60,applicable,100,180,high,100,200,40,80,80,150,rapid_growth,18,30,5.5,7.5,60,85,nutrient_deficiency,apply_nitrogen_fertilizer
+tomato,standard,Loamy,flowering,5,61,80,applicable,150,250,medium,60,120,30,60,120,200,reproductive_support,18,30,5.5,7.5,60,85,flower_drop,ensure_irrigation
+tomato,standard,Loamy,fruit_set_or_grain_fill,6,81,110,applicable,120,200,medium,40,80,20,40,150,250,fruit_development,18,30,5.5,7.5,60,85,drought_stress,maintain_moisture
+tomato,standard,Loamy,maturity,7,111,130,applicable,60,120,low,20,40,10,20,60,120,fruit_maturation,18,30,5.5,7.5,60,85,fruit_cracking,reduce_irrigation
+tomato,standard,Loamy,harvest_ready,8,131,150,applicable,30,60,low,0,20,0,20,0,20,harvest_preparation,18,30,5.5,7.5,60,85,post_harvest_loss,harvest_on_time
+onion,standard,Loamy,planting,1,0,5,applicable,15,30,high,20,40,30,60,20,40,root_establishment,15,25,5.5,7,60,85,poor_establishment,ensure_proper_spacing
+onion,standard,Loamy,germination,2,6,12,applicable,30,60,medium,20,40,40,80,20,40,root_growth,15,25,5.5,7,60,85,poor_emergence,maintain_soil_moisture
+onion,standard,Loamy,seedling,3,13,30,applicable,40,80,high,40,80,30,60,40,80,leaf_development,15,25,5.5,7,60,85,pest_damage,apply_protection_measures
+onion,standard,Loamy,vegetative,4,31,70,applicable,80,150,high,80,120,40,80,80,150,bulb_development,15,25,5.5,7,60,85,nutrient_deficiency,apply_nitrogen_fertilizer
+onion,standard,Loamy,flowering,5,71,90,not_applicable,100,180,medium,40,80,20,40,80,120,reproductive_support,15,25,5.5,7,60,85,bolting,monitor_crop
+onion,standard,Loamy,fruit_set_or_grain_fill,6,91,110,not_applicable,80,150,medium,30,60,20,40,100,150,bulb_growth,15,25,5.5,7,60,85,drought_stress,maintain_moisture
+onion,standard,Loamy,maturity,7,111,130,applicable,50,100,low,20,40,10,20,60,120,bulb_maturation,15,25,5.5,7,60,85,rot,reduce_irrigation
+onion,standard,Loamy,harvest_ready,8,131,150,applicable,20,40,low,0,20,0,20,0,20,harvest_preparation,15,25,5.5,7,60,85,post_harvest_loss,harvest_on_time
+barley,standard,Clay,planting,1,0,5,applicable,15,30,high,20,40,30,60,20,40,root_establishment,10,25,6,8,50,80,poor_establishment,ensure_proper_spacing
+barley,standard,Clay,germination,2,6,10,applicable,30,60,medium,20,40,40,80,20,40,root_growth,10,25,6,8,50,80,poor_emergence,maintain_soil_moisture
+barley,standard,Clay,seedling,3,11,25,applicable,40,80,high,40,80,30,60,40,80,leaf_development,10,25,6,8,50,80,pest_damage,apply_protection_measures
+barley,standard,Clay,vegetative,4,26,60,applicable,80,150,high,80,140,40,80,80,150,tillering,10,25,6,8,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+barley,standard,Clay,flowering,5,61,80,applicable,120,200,medium,60,120,30,60,100,180,reproductive_support,10,25,6,8,50,80,heat_stress,ensure_irrigation
+barley,standard,Clay,fruit_set_or_grain_fill,6,81,110,applicable,100,180,medium,40,80,20,40,120,200,grain_development,10,25,6,8,50,80,drought_stress,maintain_moisture
+barley,standard,Clay,maturity,7,111,130,applicable,50,100,low,20,40,10,20,60,120,grain_maturation,10,25,6,8,50,80,lodging,reduce_irrigation
+barley,standard,Clay,harvest_ready,8,131,150,applicable,20,40,low,0,20,0,20,0,20,harvest_preparation,10,25,6,8,50,80,post_harvest_loss,harvest_on_time
+barley,standard,Silt,planting,1,0,5,applicable,15,30,high,20,40,30,60,20,40,root_establishment,10,25,6,8,50,80,poor_establishment,ensure_proper_spacing
+barley,standard,Silt,germination,2,6,10,applicable,30,60,medium,20,40,40,80,20,40,root_growth,10,25,6,8,50,80,poor_emergence,maintain_soil_moisture
+barley,standard,Silt,seedling,3,11,25,applicable,40,80,high,40,80,30,60,40,80,leaf_development,10,25,6,8,50,80,pest_damage,apply_protection_measures
+barley,standard,Silt,vegetative,4,26,60,applicable,80,150,high,80,140,40,80,80,150,tillering,10,25,6,8,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+barley,standard,Silt,flowering,5,61,80,applicable,120,200,medium,60,120,30,60,100,180,reproductive_support,10,25,6,8,50,80,heat_stress,ensure_irrigation
+barley,standard,Silt,fruit_set_or_grain_fill,6,81,110,applicable,100,180,medium,40,80,20,40,120,200,grain_development,10,25,6,8,50,80,drought_stress,maintain_moisture
+barley,standard,Silt,maturity,7,111,130,applicable,50,100,low,20,40,10,20,60,120,grain_maturation,10,25,6,8,50,80,lodging,reduce_irrigation
+barley,standard,Silt,harvest_ready,8,131,150,applicable,20,40,low,0,20,0,20,0,20,harvest_preparation,10,25,6,8,50,80,post_harvest_loss,harvest_on_time
+barley,standard,Loamy,planting,1,0,5,applicable,15,30,high,20,40,30,60,20,40,root_establishment,10,25,6,8,50,80,poor_establishment,ensure_proper_spacing
+barley,standard,Loamy,germination,2,6,10,applicable,30,60,medium,20,40,40,80,20,40,root_growth,10,25,6,8,50,80,poor_emergence,maintain_soil_moisture
+barley,standard,Loamy,seedling,3,11,25,applicable,40,80,high,40,80,30,60,40,80,leaf_development,10,25,6,8,50,80,pest_damage,apply_protection_measures
+barley,standard,Loamy,vegetative,4,26,60,applicable,80,150,high,80,140,40,80,80,150,tillering,10,25,6,8,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+barley,standard,Loamy,flowering,5,61,80,applicable,120,200,medium,60,120,30,60,100,180,reproductive_support,10,25,6,8,50,80,heat_stress,ensure_irrigation
+barley,standard,Loamy,fruit_set_or_grain_fill,6,81,110,applicable,100,180,medium,40,80,20,40,120,200,grain_development,10,25,6,8,50,80,drought_stress,maintain_moisture
+barley,standard,Loamy,maturity,7,111,130,applicable,50,100,low,20,40,10,20,60,120,grain_maturation,10,25,6,8,50,80,lodging,reduce_irrigation
+barley,standard,Loamy,harvest_ready,8,131,150,applicable,20,40,low,0,20,0,20,0,20,harvest_preparation,10,25,6,8,50,80,post_harvest_loss,harvest_on_time
+wheat,standard,Loamy,planting,1,0,5,applicable,15,30,high,20,40,30,60,20,40,root_establishment,10,25,6,7.5,50,80,poor_establishment,ensure_proper_spacing
+wheat,standard,Loamy,germination,2,6,10,applicable,30,60,medium,20,40,40,80,20,40,root_growth,10,25,6,7.5,50,80,poor_emergence,maintain_soil_moisture
+wheat,standard,Loamy,seedling,3,11,25,applicable,40,80,high,40,80,30,60,40,80,leaf_development,10,25,6,7.5,50,80,pest_damage,apply_protection_measures
+wheat,standard,Loamy,vegetative,4,26,60,applicable,80,150,high,80,140,40,80,80,150,tillering,10,25,6,7.5,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+wheat,standard,Loamy,flowering,5,61,80,applicable,120,200,medium,60,120,30,60,100,180,reproductive_support,10,25,6,7.5,50,80,heat_stress,ensure_irrigation
+wheat,standard,Loamy,fruit_set_or_grain_fill,6,81,110,applicable,100,180,medium,40,80,20,40,120,200,grain_development,10,25,6,7.5,50,80,drought_stress,maintain_moisture
+wheat,standard,Loamy,maturity,7,111,130,applicable,50,100,low,20,40,10,20,60,120,grain_maturation,10,25,6,7.5,50,80,lodging,reduce_irrigation
+wheat,standard,Loamy,harvest_ready,8,131,150,applicable,20,40,low,0,20,0,20,0,20,harvest_preparation,10,25,6,7.5,50,80,post_harvest_loss,harvest_on_time
+wheat,standard,Sandy,planting,1,0,5,applicable,15,30,high,20,40,30,60,20,40,root_establishment,10,25,6,7.5,50,80,poor_establishment,ensure_proper_spacing
+wheat,standard,Sandy,germination,2,6,10,applicable,30,60,medium,20,40,40,80,20,40,root_growth,10,25,6,7.5,50,80,poor_emergence,maintain_soil_moisture
+wheat,standard,Sandy,seedling,3,11,25,applicable,40,80,high,40,80,30,60,40,80,leaf_development,10,25,6,7.5,50,80,pest_damage,apply_protection_measures
+wheat,standard,Sandy,vegetative,4,26,60,applicable,80,150,high,80,140,40,80,80,150,tillering,10,25,6,7.5,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+wheat,standard,Sandy,flowering,5,61,80,applicable,120,200,medium,60,120,30,60,100,180,reproductive_support,10,25,6,7.5,50,80,heat_stress,ensure_irrigation
+wheat,standard,Sandy,fruit_set_or_grain_fill,6,81,110,applicable,100,180,medium,40,80,20,40,120,200,grain_development,10,25,6,7.5,50,80,drought_stress,maintain_moisture
+wheat,standard,Sandy,maturity,7,111,130,applicable,50,100,low,20,40,10,20,60,120,grain_maturation,10,25,6,7.5,50,80,lodging,reduce_irrigation
+wheat,standard,Sandy,harvest_ready,8,131,150,applicable,20,40,low,0,20,0,20,0,20,harvest_preparation,10,25,6,7.5,50,80,post_harvest_loss,harvest_on_time
+wheat,standard,Clay,planting,1,0,5,applicable,15,30,high,20,40,30,60,20,40,root_establishment,10,25,6,7.5,50,80,poor_establishment,ensure_proper_spacing
+wheat,standard,Clay,germination,2,6,10,applicable,30,60,medium,20,40,40,80,20,40,root_growth,10,25,6,7.5,50,80,poor_emergence,maintain_soil_moisture
+wheat,standard,Clay,seedling,3,11,25,applicable,40,80,high,40,80,30,60,40,80,leaf_development,10,25,6,7.5,50,80,pest_damage,apply_protection_measures
+wheat,standard,Clay,vegetative,4,26,60,applicable,80,150,high,80,140,40,80,80,150,tillering,10,25,6,7.5,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+wheat,standard,Clay,flowering,5,61,80,applicable,120,200,medium,60,120,30,60,100,180,reproductive_support,10,25,6,7.5,50,80,heat_stress,ensure_irrigation
+wheat,standard,Clay,fruit_set_or_grain_fill,6,81,110,applicable,100,180,medium,40,80,20,40,120,200,grain_development,10,25,6,7.5,50,80,drought_stress,maintain_moisture
+wheat,standard,Clay,maturity,7,111,130,applicable,50,100,low,20,40,10,20,60,120,grain_maturation,10,25,6,7.5,50,80,lodging,reduce_irrigation
+wheat,standard,Clay,harvest_ready,8,131,150,applicable,20,40,low,0,20,0,20,0,20,harvest_preparation,10,25,6,7.5,50,80,post_harvest_loss,harvest_on_time
+Rice,Standard,Alluvial,planting,1,0,7,applicable,45,125,high,10,20,15,25,10,20,root_development,20,40,5,8,60,90,poor_establishment,ensure_proper_land_preparation
+Rice,Standard,Alluvial,germination,2,5,10,applicable,90,250,high,10,25,20,35,10,20,root_development,20,40,5,8,60,90,poor_emergence,maintain_soil_moisture
+Rice,Standard,Alluvial,seedling,3,10,20,applicable,135,375,high,20,40,15,30,15,30,early_growth,20,40,5,8,60,90,seedling_mortality,apply_balanced_fertilizer
+Rice,Standard,Alluvial,vegetative,4,20,50,applicable,270,750,high,60,120,20,40,30,60,leaf_growth,20,40,5,8,60,90,weed_competition,apply_nitrogen_fertilizer
+Rice,Standard,Alluvial,flowering,5,50,70,applicable,180,500,medium,40,80,20,40,60,100,reproductive_support,20,40,5,8,60,90,flower_drop,ensure_irrigation
+Rice,Standard,Alluvial,fruit_set_or_grain_fill,6,70,100,applicable,135,375,medium,30,60,15,30,60,100,grain_development,20,40,5,8,60,90,grain_shriveling,maintain_water_levels
+Rice,Standard,Alluvial,maturity,7,100,120,applicable,27,75,low,10,20,10,20,20,40,ripening,20,40,5,8,60,90,lodging,reduce_irrigation
+Rice,Standard,Alluvial,harvest_ready,8,120,140,applicable,18,50,low,0,0,0,0,0,0,none,20,40,5,8,60,90,overdrying,harvest_on_time
+Rice,Standard,Loamy,planting,1,0,7,applicable,45,125,high,10,20,15,25,10,20,root_development,20,40,5,8,60,90,poor_establishment,ensure_proper_land_preparation
+Rice,Standard,Loamy,germination,2,5,10,applicable,90,250,high,10,25,20,35,10,20,root_development,20,40,5,8,60,90,poor_emergence,maintain_soil_moisture
+Rice,Standard,Loamy,seedling,3,10,20,applicable,135,375,high,20,40,15,30,15,30,early_growth,20,40,5,8,60,90,seedling_mortality,apply_balanced_fertilizer
+Rice,Standard,Loamy,vegetative,4,20,50,applicable,270,750,high,60,120,20,40,30,60,leaf_growth,20,40,5,8,60,90,weed_competition,apply_nitrogen_fertilizer
+Rice,Standard,Loamy,flowering,5,50,70,applicable,180,500,medium,40,80,20,40,60,100,reproductive_support,20,40,5,8,60,90,flower_drop,ensure_irrigation
+Rice,Standard,Loamy,fruit_set_or_grain_fill,6,70,100,applicable,135,375,medium,30,60,15,30,60,100,grain_development,20,40,5,8,60,90,grain_shriveling,maintain_water_levels
+Rice,Standard,Loamy,maturity,7,100,120,applicable,27,75,low,10,20,10,20,20,40,ripening,20,40,5,8,60,90,lodging,reduce_irrigation
+Rice,Standard,Loamy,harvest_ready,8,120,140,applicable,18,50,low,0,0,0,0,0,0,none,20,40,5,8,60,90,overdrying,harvest_on_time
+Maize,Sweet,Clay,planting,1,0,7,applicable,20,40,high,10,20,15,25,10,20,root_development,18,32,5.5,7.5,50,85,poor_establishment,ensure_proper_land_preparation
+Maize,Sweet,Clay,germination,2,5,10,applicable,30,60,high,10,25,20,40,10,20,root_development,18,32,5.5,7.5,50,85,poor_emergence,maintain_soil_moisture
+Maize,Sweet,Clay,seedling,3,10,20,applicable,40,80,high,20,40,15,30,15,30,early_growth,18,32,5.5,7.5,50,85,seedling_mortality,apply_balanced_fertilizer
+Maize,Sweet,Clay,vegetative,4,20,50,applicable,80,150,high,80,150,20,40,30,60,leaf_growth,18,32,5.5,7.5,50,85,weed_competition,apply_nitrogen_fertilizer
+Maize,Sweet,Clay,flowering,5,50,70,applicable,100,180,medium,50,100,20,40,60,100,reproductive_support,18,32,5.5,7.5,50,85,flower_drop,ensure_irrigation
+Maize,Sweet,Clay,fruit_set_or_grain_fill,6,70,100,applicable,80,140,medium,40,80,15,30,60,100,grain_development,18,32,5.5,7.5,50,85,grain_shriveling,maintain_soil_moisture
+Maize,Sweet,Clay,maturity,7,100,120,applicable,20,40,low,10,20,10,20,20,40,ripening,18,32,5.5,7.5,50,85,lodging,reduce_irrigation
+Maize,Sweet,Clay,harvest_ready,8,120,140,applicable,10,20,low,0,0,0,0,0,0,none,18,32,5.5,7.5,50,85,overdrying,harvest_on_time
+Maize,Dent,Sandy,planting,1,0,7,applicable,20,40,high,10,20,15,25,10,20,root_development,18,32,5.5,7.5,50,85,poor_establishment,ensure_proper_land_preparation
+Maize,Dent,Sandy,germination,2,5,10,applicable,30,60,high,10,25,20,40,10,20,root_development,18,32,5.5,7.5,50,85,poor_emergence,maintain_soil_moisture
+Maize,Dent,Sandy,seedling,3,10,20,applicable,40,80,high,20,40,15,30,15,30,early_growth,18,32,5.5,7.5,50,85,seedling_mortality,apply_balanced_fertilizer
+Maize,Dent,Sandy,vegetative,4,20,50,applicable,80,150,high,80,150,20,40,30,60,leaf_growth,18,32,5.5,7.5,50,85,weed_competition,apply_nitrogen_fertilizer
+Maize,Dent,Sandy,flowering,5,50,70,applicable,100,180,medium,50,100,20,40,60,100,reproductive_support,18,32,5.5,7.5,50,85,flower_drop,ensure_irrigation
+Maize,Dent,Sandy,fruit_set_or_grain_fill,6,70,100,applicable,80,140,medium,40,80,15,30,60,100,grain_development,18,32,5.5,7.5,50,85,grain_shriveling,maintain_soil_moisture
+Maize,Dent,Sandy,maturity,7,100,120,applicable,20,40,low,10,20,10,20,20,40,ripening,18,32,5.5,7.5,50,85,lodging,reduce_irrigation
+Maize,Dent,Sandy,harvest_ready,8,120,140,applicable,10,20,low,0,0,0,0,0,0,none,18,32,5.5,7.5,50,85,overdrying,harvest_on_time
+Thinai (Foxtail Millet),Standard,Alluvial,planting,1,0,5,applicable,15,30,high,10,20,15,25,10,20,root_development,20,30,5.5,7,40,75,poor_establishment,ensure_proper_land_preparation
+Thinai (Foxtail Millet),Standard,Alluvial,germination,2,5,10,applicable,25,50,high,10,20,20,40,10,20,root_development,20,30,5.5,7,40,75,poor_emergence,maintain_soil_moisture
+Thinai (Foxtail Millet),Standard,Alluvial,seedling,3,10,20,applicable,30,60,high,20,40,15,30,15,30,early_growth,20,30,5.5,7,40,75,seedling_mortality,apply_balanced_fertilizer
+Thinai (Foxtail Millet),Standard,Alluvial,vegetative,4,20,45,applicable,60,120,high,60,100,20,40,30,60,leaf_growth,20,30,5.5,7,40,75,weed_competition,apply_nitrogen_fertilizer
+Thinai (Foxtail Millet),Standard,Alluvial,flowering,5,45,65,applicable,80,140,medium,40,80,20,40,50,90,reproductive_support,20,30,5.5,7,40,75,flower_drop,ensure_irrigation
+Thinai (Foxtail Millet),Standard,Alluvial,fruit_set_or_grain_fill,6,65,85,applicable,70,120,medium,30,60,15,30,50,90,grain_development,20,30,5.5,7,40,75,grain_shriveling,maintain_soil_moisture
+Thinai (Foxtail Millet),Standard,Alluvial,maturity,7,85,100,applicable,20,40,low,10,20,10,20,20,40,ripening,20,30,5.5,7,40,75,lodging,reduce_irrigation
+Thinai (Foxtail Millet),Standard,Alluvial,harvest_ready,8,100,110,applicable,10,20,low,0,0,0,0,0,0,none,20,30,5.5,7,40,75,overdrying,harvest_on_time
+Thinai (Foxtail Millet),Standard,Loamy,planting,1,0,5,applicable,15,30,high,10,20,15,25,10,20,root_development,20,30,5.5,7,40,75,poor_establishment,ensure_proper_land_preparation
+Thinai (Foxtail Millet),Standard,Loamy,germination,2,5,10,applicable,25,50,high,10,20,20,40,10,20,root_development,20,30,5.5,7,40,75,poor_emergence,maintain_soil_moisture
+Thinai (Foxtail Millet),Standard,Loamy,seedling,3,10,20,applicable,30,60,high,20,40,15,30,15,30,early_growth,20,30,5.5,7,40,75,seedling_mortality,apply_balanced_fertilizer
+Thinai (Foxtail Millet),Standard,Loamy,vegetative,4,20,45,applicable,60,120,high,60,100,20,40,30,60,leaf_growth,20,30,5.5,7,40,75,weed_competition,apply_nitrogen_fertilizer
+Thinai (Foxtail Millet),Standard,Loamy,flowering,5,45,65,applicable,80,140,medium,40,80,20,40,50,90,reproductive_support,20,30,5.5,7,40,75,flower_drop,ensure_irrigation
+Thinai (Foxtail Millet),Standard,Loamy,fruit_set_or_grain_fill,6,65,85,applicable,70,120,medium,30,60,15,30,50,90,grain_development,20,30,5.5,7,40,75,grain_shriveling,maintain_soil_moisture
+Thinai (Foxtail Millet),Standard,Loamy,maturity,7,85,100,applicable,20,40,low,10,20,10,20,20,40,ripening,20,30,5.5,7,40,75,lodging,reduce_irrigation
+Thinai (Foxtail Millet),Standard,Loamy,harvest_ready,8,100,110,applicable,10,20,low,0,0,0,0,0,0,none,20,30,5.5,7,40,75,overdrying,harvest_on_time
+Varagu (Kodo Millet),Standard,Clay,planting,1,0,5,applicable,15,30,high,10,20,15,25,10,20,root_development,25,35,5.5,6.5,40,70,poor_establishment,ensure_proper_land_preparation
+Varagu (Kodo Millet),Standard,Clay,germination,2,5,10,applicable,25,50,high,10,20,20,40,10,20,root_development,25,35,5.5,6.5,40,70,poor_emergence,maintain_soil_moisture
+Varagu (Kodo Millet),Standard,Clay,seedling,3,10,20,applicable,30,60,high,20,40,15,30,15,30,early_growth,25,35,5.5,6.5,40,70,seedling_mortality,apply_balanced_fertilizer
+Varagu (Kodo Millet),Standard,Clay,vegetative,4,20,45,applicable,60,120,high,60,100,20,40,30,60,leaf_growth,25,35,5.5,6.5,40,70,weed_competition,apply_nitrogen_fertilizer
+Varagu (Kodo Millet),Standard,Clay,flowering,5,45,65,applicable,80,140,medium,40,80,20,40,50,90,reproductive_support,25,35,5.5,6.5,40,70,flower_drop,ensure_irrigation
+Varagu (Kodo Millet),Standard,Clay,fruit_set_or_grain_fill,6,65,85,applicable,70,120,medium,30,60,15,30,50,90,grain_development,25,35,5.5,6.5,40,70,grain_shriveling,maintain_soil_moisture
+Varagu (Kodo Millet),Standard,Clay,maturity,7,85,100,applicable,20,40,low,10,20,10,20,20,40,ripening,25,35,5.5,6.5,40,70,lodging,reduce_irrigation
+Varagu (Kodo Millet),Standard,Clay,harvest_ready,8,100,110,applicable,10,20,low,0,0,0,0,0,0,none,25,35,5.5,6.5,40,70,overdrying,harvest_on_time
+Passion Fruit,Standard,Loamy,planting,1,0,14,applicable,20,40,high,10,20,20,40,10,20,root_development,18,30,5.5,7.5,60,85,poor_establishment,ensure_proper_land_preparation
+Passion Fruit,Standard,Loamy,germination,2,14,28,applicable,30,60,high,10,20,30,60,10,20,root_development,18,30,5.5,7.5,60,85,poor_emergence,maintain_soil_moisture
+Passion Fruit,Standard,Loamy,seedling,3,28,60,applicable,40,80,high,20,40,20,40,20,40,early_growth,18,30,5.5,7.5,60,85,seedling_mortality,apply_balanced_fertilizer
+Passion Fruit,Standard,Loamy,vegetative,4,60,180,applicable,80,150,high,80,150,20,40,40,80,leaf_growth,18,30,5.5,7.5,60,85,weed_competition,apply_nitrogen_fertilizer
+Passion Fruit,Standard,Loamy,flowering,5,180,240,applicable,100,180,medium,50,100,20,40,80,140,reproductive_support,18,30,5.5,7.5,60,85,flower_drop,ensure_irrigation
+Passion Fruit,Standard,Loamy,fruit_set_or_grain_fill,6,240,300,applicable,80,150,medium,40,80,20,40,80,140,fruit_development,18,30,5.5,7.5,60,85,fruit_drop,maintain_soil_moisture
+Passion Fruit,Standard,Loamy,maturity,7,300,330,applicable,30,60,low,10,20,10,20,20,40,ripening,18,30,5.5,7.5,60,85,disease_pressure,reduce_irrigation
+Passion Fruit,Standard,Loamy,harvest_ready,8,330,365,applicable,20,40,low,0,0,0,0,0,0,none,18,30,5.5,7.5,60,85,overripening,harvest_on_time
+Orange,Standard,Loamy,planting,1,0,21,applicable,20,40,high,10,20,20,40,10,20,root_development,20,33,5.5,7.5,60,85,poor_establishment,ensure_proper_land_preparation
+Orange,Standard,Loamy,germination,2,21,35,not_applicable,unknown,unknown,high,unknown,unknown,unknown,unknown,unknown,unknown,unknown,20,33,5.5,7.5,60,85,propagation_failure,use_grafted_seedlings
+Orange,Standard,Loamy,seedling,3,35,90,applicable,40,80,high,20,40,20,40,20,40,early_growth,20,33,5.5,7.5,60,85,seedling_mortality,apply_balanced_fertilizer
+Orange,Standard,Loamy,vegetative,4,90,365,applicable,80,150,high,80,150,20,40,40,80,leaf_growth,20,33,5.5,7.5,60,85,weed_competition,apply_nitrogen_fertilizer
+Orange,Standard,Loamy,flowering,5,365,420,applicable,100,180,medium,40,80,20,40,80,140,reproductive_support,20,33,5.5,7.5,60,85,flower_drop,ensure_irrigation
+Orange,Standard,Loamy,fruit_set_or_grain_fill,6,420,600,applicable,80,150,medium,40,80,20,40,80,140,fruit_development,20,33,5.5,7.5,60,85,fruit_drop,maintain_soil_moisture
+Orange,Standard,Loamy,maturity,7,600,660,applicable,30,60,low,10,20,10,20,20,40,ripening,20,33,5.5,7.5,60,85,pest_attack,reduce_irrigation
+Orange,Standard,Loamy,harvest_ready,8,660,720,applicable,20,40,low,0,0,0,0,0,0,none,20,33,5.5,7.5,60,85,overripening,harvest_on_time
+Lemon,Standard,Loamy,planting,1,0,21,applicable,20,40,high,10,20,20,40,10,20,root_development,20,32,5.5,7.5,60,85,poor_establishment,ensure_proper_land_preparation
+Lemon,Standard,Loamy,germination,2,21,35,not_applicable,unknown,unknown,high,unknown,unknown,unknown,unknown,unknown,unknown,unknown,20,32,5.5,7.5,60,85,propagation_failure,use_grafted_seedlings
+Lemon,Standard,Loamy,seedling,3,35,90,applicable,40,80,high,20,40,20,40,20,40,early_growth,20,32,5.5,7.5,60,85,seedling_mortality,apply_balanced_fertilizer
+Lemon,Standard,Loamy,vegetative,4,90,365,applicable,80,150,high,80,150,20,40,40,80,leaf_growth,20,32,5.5,7.5,60,85,weed_competition,apply_nitrogen_fertilizer
+Lemon,Standard,Loamy,flowering,5,365,420,applicable,100,180,medium,40,80,20,40,80,140,reproductive_support,20,32,5.5,7.5,60,85,flower_drop,ensure_irrigation
+Lemon,Standard,Loamy,fruit_set_or_grain_fill,6,420,600,applicable,80,150,medium,40,80,20,40,80,140,fruit_development,20,32,5.5,7.5,60,85,fruit_drop,maintain_soil_moisture
+Lemon,Standard,Loamy,maturity,7,600,660,applicable,30,60,low,10,20,10,20,20,40,ripening,20,32,5.5,7.5,60,85,pest_attack,reduce_irrigation
+Lemon,Standard,Loamy,harvest_ready,8,660,720,applicable,20,40,low,0,0,0,0,0,0,none,20,32,5.5,7.5,60,85,overripening,harvest_on_time
+Lime,Standard,Sandy Loam,planting,1,0,21,applicable,20,40,high,10,20,20,40,10,20,root_development,20,32,5,7.5,60,85,poor_establishment,ensure_proper_land_preparation
+Lime,Standard,Sandy Loam,germination,2,21,35,not_applicable,unknown,unknown,high,unknown,unknown,unknown,unknown,unknown,unknown,unknown,20,32,5,7.5,60,85,propagation_failure,use_grafted_seedlings
+Lime,Standard,Sandy Loam,seedling,3,35,90,applicable,40,80,high,20,40,20,40,20,40,early_growth,20,32,5,7.5,60,85,seedling_mortality,apply_balanced_fertilizer
+Lime,Standard,Sandy Loam,vegetative,4,90,365,applicable,80,150,high,80,150,20,40,40,80,leaf_growth,20,32,5,7.5,60,85,weed_competition,apply_nitrogen_fertilizer
+Lime,Standard,Sandy Loam,flowering,5,365,420,applicable,100,180,medium,40,80,20,40,80,140,reproductive_support,20,32,5,7.5,60,85,flower_drop,ensure_irrigation
+Lime,Standard,Sandy Loam,fruit_set_or_grain_fill,6,420,600,applicable,80,150,medium,40,80,20,40,80,140,fruit_development,20,32,5,7.5,60,85,fruit_drop,maintain_soil_moisture
+Lime,Standard,Sandy Loam,maturity,7,600,660,applicable,30,60,low,10,20,10,20,20,40,ripening,20,32,5,7.5,60,85,pest_attack,reduce_irrigation
+Lime,Standard,Sandy Loam,harvest_ready,8,660,720,applicable,20,40,low,0,0,0,0,0,0,none,20,32,5,7.5,60,85,overripening,harvest_on_time
+Guava,Standard,Sandy Loam,planting,1,0,14,applicable,20,40,high,10,20,20,40,10,20,root_development,18,30,5,7.5,55,85,poor_establishment,ensure_proper_land_preparation
+Guava,Standard,Sandy Loam,germination,2,14,28,not_applicable,unknown,unknown,high,unknown,unknown,unknown,unknown,unknown,unknown,unknown,18,30,5,7.5,55,85,propagation_failure,use_grafted_seedlings
+Guava,Standard,Sandy Loam,seedling,3,28,60,applicable,40,80,high,20,40,20,40,20,40,early_growth,18,30,5,7.5,55,85,seedling_mortality,apply_balanced_fertilizer
+Guava,Standard,Sandy Loam,vegetative,4,60,180,applicable,80,150,high,80,150,20,40,40,80,leaf_growth,18,30,5,7.5,55,85,weed_competition,apply_nitrogen_fertilizer
+Guava,Standard,Sandy Loam,flowering,5,180,240,applicable,100,180,medium,40,80,20,40,80,140,reproductive_support,18,30,5,7.5,55,85,flower_drop,ensure_irrigation
+Guava,Standard,Sandy Loam,fruit_set_or_grain_fill,6,240,300,applicable,80,150,medium,40,80,20,40,80,140,fruit_development,18,30,5,7.5,55,85,fruit_drop,maintain_soil_moisture
+Guava,Standard,Sandy Loam,maturity,7,300,330,applicable,30,60,low,10,20,10,20,20,40,ripening,18,30,5,7.5,55,85,pest_attack,reduce_irrigation
+Guava,Standard,Sandy Loam,harvest_ready,8,330,365,applicable,20,40,low,0,0,0,0,0,0,none,18,30,5,7.5,55,85,overripening,harvest_on_time
+Pawpaw,Standard,Loamy,planting,1,0,10,applicable,20,40,high,10,20,20,40,10,20,root_development,20,35,5.5,7.5,60,85,poor_establishment,ensure_proper_land_preparation
+Pawpaw,Standard,Loamy,germination,2,10,20,applicable,30,60,high,10,20,30,60,10,20,root_development,20,35,5.5,7.5,60,85,poor_emergence,maintain_soil_moisture
+Pawpaw,Standard,Loamy,seedling,3,20,45,applicable,40,80,high,20,40,20,40,20,40,early_growth,20,35,5.5,7.5,60,85,seedling_mortality,apply_balanced_fertilizer
+Pawpaw,Standard,Loamy,vegetative,4,45,150,applicable,80,150,high,80,150,20,40,40,80,leaf_growth,20,35,5.5,7.5,60,85,weed_competition,apply_nitrogen_fertilizer
+Pawpaw,Standard,Loamy,flowering,5,150,210,applicable,100,180,medium,40,80,20,40,80,140,reproductive_support,20,35,5.5,7.5,60,85,flower_drop,ensure_irrigation
+Pawpaw,Standard,Loamy,fruit_set_or_grain_fill,6,210,300,applicable,80,150,medium,40,80,20,40,80,140,fruit_development,20,35,5.5,7.5,60,85,fruit_drop,maintain_soil_moisture
+Pawpaw,Standard,Loamy,maturity,7,300,330,applicable,30,60,low,10,20,10,20,20,40,ripening,20,35,5.5,7.5,60,85,disease_pressure,reduce_irrigation
+Pawpaw,Standard,Loamy,harvest_ready,8,330,365,applicable,20,40,low,0,0,0,0,0,0,none,20,35,5.5,7.5,60,85,overripening,harvest_on_time
+Tree Tomato,Standard,Loamy,planting,1,0,14,applicable,20,40,high,10,20,20,40,10,20,root_development,15,25,5.5,7,60,85,poor_establishment,ensure_proper_land_preparation
+Tree Tomato,Standard,Loamy,germination,2,14,28,applicable,30,60,high,10,20,30,60,10,20,root_development,15,25,5.5,7,60,85,poor_emergence,maintain_soil_moisture
+Tree Tomato,Standard,Loamy,seedling,3,28,60,applicable,40,80,high,20,40,20,40,20,40,early_growth,15,25,5.5,7,60,85,seedling_mortality,apply_balanced_fertilizer
+Tree Tomato,Standard,Loamy,vegetative,4,60,150,applicable,80,150,high,80,150,20,40,40,80,leaf_growth,15,25,5.5,7,60,85,weed_competition,apply_nitrogen_fertilizer
+Tree Tomato,Standard,Loamy,flowering,5,150,210,applicable,100,180,medium,40,80,20,40,80,140,reproductive_support,15,25,5.5,7,60,85,flower_drop,ensure_irrigation
+Tree Tomato,Standard,Loamy,fruit_set_or_grain_fill,6,210,300,applicable,80,150,medium,40,80,20,40,80,140,fruit_development,15,25,5.5,7,60,85,fruit_drop,maintain_soil_moisture
+Tree Tomato,Standard,Loamy,maturity,7,300,330,applicable,30,60,low,10,20,10,20,20,40,ripening,15,25,5.5,7,60,85,disease_pressure,reduce_irrigation
+Tree Tomato,Standard,Loamy,harvest_ready,8,330,365,applicable,20,40,low,0,0,0,0,0,0,none,15,25,5.5,7,60,85,overripening,harvest_on_time
+cabbage,Standard,Loamy,planting,1,0,5,applicable,5,15,high,10,20,15,25,10,20,root_development,15,20,6,6.5,70,90,poor_establishment,prepare_seedbed
+cabbage,Standard,Loamy,germination,2,5,10,applicable,15,30,medium,10,20,20,40,10,20,root_development,15,20,6,6.5,70,90,poor_emergence,maintain_soil_moisture
+cabbage,Standard,Loamy,seedling,3,10,20,applicable,20,40,high,30,60,20,40,20,40,leaf_development,15,20,6,6.5,70,90,damping_off,apply_fungicide
+cabbage,Standard,Loamy,vegetative,4,20,50,applicable,40,80,high,80,150,30,60,40,80,leaf_growth,15,20,6,6.5,70,90,nutrient_deficiency,apply_nitrogen_fertilizer
+cabbage,Standard,Loamy,flowering,5,50,70,not_applicable,50,90,medium,40,80,20,40,60,100,potassium_support,15,20,6,6.5,70,90,bolting,control_temperature
+cabbage,Standard,Loamy,fruit_set_or_grain_fill,6,70,90,not_applicable,40,80,medium,30,60,20,40,60,100,potassium_support,15,20,6,6.5,70,90,head_cracking,maintain_irrigation
+cabbage,Standard,Loamy,maturity,7,90,110,applicable,20,40,low,10,20,10,20,20,40,hardening,15,20,6,6.5,70,90,over_maturity,reduce_irrigation
+cabbage,Standard,Loamy,harvest_ready,8,110,130,applicable,10,20,low,0,10,0,10,10,20,quality_maintenance,15,20,6,6.5,70,90,spoilage,harvest_timely
+kale,Standard,Loamy,planting,1,0,5,applicable,5,15,high,10,20,15,25,10,20,root_development,10,25,6,7.5,60,85,poor_establishment,prepare_seedbed
+kale,Standard,Loamy,germination,2,5,10,applicable,15,30,medium,10,20,20,40,10,20,root_development,10,25,6,7.5,60,85,poor_emergence,maintain_soil_moisture
+kale,Standard,Loamy,seedling,3,10,20,applicable,20,40,high,30,60,20,40,20,40,leaf_development,10,25,6,7.5,60,85,damping_off,apply_fungicide
+kale,Standard,Loamy,vegetative,4,20,60,applicable,40,80,high,80,150,30,60,40,80,leaf_growth,10,25,6,7.5,60,85,nutrient_deficiency,apply_nitrogen_fertilizer
+kale,Standard,Loamy,flowering,5,60,80,not_applicable,50,90,medium,40,80,20,40,60,100,potassium_support,10,25,6,7.5,60,85,bolting,control_temperature
+kale,Standard,Loamy,fruit_set_or_grain_fill,6,80,100,not_applicable,40,80,medium,30,60,20,40,60,100,potassium_support,10,25,6,7.5,60,85,leaf_toughness,maintain_irrigation
+kale,Standard,Loamy,maturity,7,100,120,applicable,20,40,low,10,20,10,20,20,40,hardening,10,25,6,7.5,60,85,over_maturity,reduce_irrigation
+kale,Standard,Loamy,harvest_ready,8,120,150,applicable,10,20,low,0,10,0,10,10,20,quality_maintenance,10,25,6,7.5,60,85,leaf_damage,harvest_timely
+spinach,Standard,Loamy,planting,1,0,3,applicable,5,15,high,10,20,15,25,10,20,root_development,10,25,6,7.5,60,85,poor_establishment,prepare_seedbed
+spinach,Standard,Loamy,germination,2,3,7,applicable,15,30,medium,10,20,20,40,10,20,root_development,10,25,6,7.5,60,85,poor_emergence,maintain_soil_moisture
+spinach,Standard,Loamy,seedling,3,7,14,applicable,20,40,high,30,60,20,40,20,40,leaf_development,10,25,6,7.5,60,85,damping_off,apply_fungicide
+spinach,Standard,Loamy,vegetative,4,14,30,applicable,40,80,high,80,120,30,60,40,80,leaf_growth,10,25,6,7.5,60,85,nutrient_deficiency,apply_nitrogen_fertilizer
+spinach,Standard,Loamy,flowering,5,30,40,not_applicable,50,90,medium,40,80,20,40,60,100,potassium_support,10,25,6,7.5,60,85,bolting,control_temperature
+spinach,Standard,Loamy,fruit_set_or_grain_fill,6,40,50,not_applicable,40,80,medium,30,60,20,40,60,100,potassium_support,10,25,6,7.5,60,85,leaf_toughness,maintain_irrigation
+spinach,Standard,Loamy,maturity,7,50,60,applicable,20,40,low,10,20,10,20,20,40,hardening,10,25,6,7.5,60,85,over_maturity,reduce_irrigation
+spinach,Standard,Loamy,harvest_ready,8,60,75,applicable,10,20,low,0,10,0,10,10,20,quality_maintenance,10,25,6,7.5,60,85,leaf_spoilage,harvest_timely
+carrot,Nairobi F1,Sandy Loam,planting,1,0,5,applicable,5,15,high,10,20,20,40,10,20,root_development,15,25,6,7,60,85,poor_establishment,prepare_seedbed
+carrot,Nairobi F1,Sandy Loam,germination,2,5,10,applicable,15,30,medium,10,20,30,60,10,20,root_development,15,25,6,7,60,85,poor_emergence,maintain_soil_moisture
+carrot,Nairobi F1,Sandy Loam,seedling,3,10,20,applicable,20,40,high,30,60,30,60,20,40,root_development,15,25,6,7,60,85,damping_off,apply_fungicide
+carrot,Nairobi F1,Sandy Loam,vegetative,4,20,60,applicable,40,80,high,60,100,30,60,40,80,root_growth,15,25,6,7,60,85,root_deformation,thin_plants
+carrot,Nairobi F1,Sandy Loam,flowering,5,60,80,not_applicable,50,90,medium,40,80,20,40,60,100,potassium_support,15,25,6,7,60,85,bolting,control_temperature
+carrot,Nairobi F1,Sandy Loam,fruit_set_or_grain_fill,6,80,100,not_applicable,40,80,medium,30,60,20,40,60,100,potassium_support,15,25,6,7,60,85,root_cracking,maintain_irrigation
+carrot,Nairobi F1,Sandy Loam,maturity,7,100,120,applicable,20,40,low,10,20,10,20,20,40,root_maturity,15,25,6,7,60,85,over_maturity,reduce_irrigation
+carrot,Nairobi F1,Sandy Loam,harvest_ready,8,120,140,applicable,10,20,low,0,10,0,10,10,20,quality_maintenance,15,25,6,7,60,85,root_damage,harvest_carefully
+capsicum,Standard,Loamy,planting,1,0,5,applicable,5,15,high,10,20,20,40,10,20,root_development,18,30,6,7,60,85,poor_establishment,prepare_seedbed
+capsicum,Standard,Loamy,germination,2,5,12,applicable,15,30,medium,10,20,30,60,10,20,root_development,18,30,6,7,60,85,poor_emergence,maintain_soil_moisture
+capsicum,Standard,Loamy,seedling,3,12,25,applicable,20,40,high,30,60,30,60,20,40,plant_establishment,18,30,6,7,60,85,damping_off,apply_fungicide
+capsicum,Standard,Loamy,vegetative,4,25,60,applicable,40,80,high,80,150,30,60,40,80,vegetative_growth,18,30,6,7,60,85,nutrient_deficiency,apply_nitrogen_fertilizer
+capsicum,Standard,Loamy,flowering,5,60,90,applicable,60,100,medium,40,80,20,40,80,120,flowering_support,18,30,6,7,60,85,flower_drop,maintain_moisture
+capsicum,Standard,Loamy,fruit_set_or_grain_fill,6,90,120,applicable,50,90,medium,40,80,20,40,80,120,fruit_development,18,30,6,7,60,85,fruit_rot,apply_fungicide
+capsicum,Standard,Loamy,maturity,7,120,150,applicable,20,40,low,10,20,10,20,20,40,ripening,18,30,6,7,60,85,over_ripening,reduce_irrigation
+capsicum,Standard,Loamy,harvest_ready,8,150,180,applicable,10,20,low,0,10,0,10,10,20,quality_maintenance,18,30,6,7,60,85,fruit_damage,harvest_timely
+lettuce,Standard,Loamy,planting,1,0,3,applicable,5,15,high,10,20,15,25,10,20,root_development,10,20,6,7,60,80,poor_establishment,prepare_seedbed
+lettuce,Standard,Loamy,germination,2,3,7,applicable,15,30,medium,10,20,20,40,10,20,root_development,10,20,6,7,60,80,poor_emergence,maintain_soil_moisture
+lettuce,Standard,Loamy,seedling,3,7,14,applicable,20,40,high,30,60,20,40,20,40,leaf_development,10,20,6,7,60,80,damping_off,apply_fungicide
+lettuce,Standard,Loamy,vegetative,4,14,30,applicable,40,80,high,60,100,30,60,40,80,leaf_growth,10,20,6,7,60,80,nutrient_deficiency,apply_nitrogen_fertilizer
+lettuce,Standard,Loamy,flowering,5,30,45,not_applicable,50,90,medium,40,80,20,40,60,100,potassium_support,10,20,6,7,60,80,bolting,control_temperature
+lettuce,Standard,Loamy,fruit_set_or_grain_fill,6,45,60,not_applicable,40,80,medium,30,60,20,40,60,100,potassium_support,10,20,6,7,60,80,leaf_toughness,maintain_irrigation
+lettuce,Standard,Loamy,maturity,7,60,70,applicable,20,40,low,10,20,10,20,20,40,hardening,10,20,6,7,60,80,over_maturity,reduce_irrigation
+lettuce,Standard,Loamy,harvest_ready,8,70,90,applicable,10,20,low,0,10,0,10,10,20,quality_maintenance,10,20,6,7,60,80,spoilage,harvest_timely
+garlic,Standard,Loamy,planting,1,0,5,applicable,5,15,high,10,20,20,40,10,20,root_development,12,25,6,7.5,60,80,poor_establishment,prepare_seedbed
+garlic,Standard,Loamy,germination,2,5,12,applicable,15,30,medium,10,20,30,60,10,20,root_development,12,25,6,7.5,60,80,poor_emergence,maintain_soil_moisture
+garlic,Standard,Loamy,seedling,3,12,25,applicable,20,40,high,30,60,30,60,20,40,plant_establishment,12,25,6,7.5,60,80,damping_off,apply_fungicide
+garlic,Standard,Loamy,vegetative,4,25,90,applicable,40,80,high,60,120,30,60,40,80,leaf_growth,12,25,6,7.5,60,80,nutrient_deficiency,apply_nitrogen_fertilizer
+garlic,Standard,Loamy,flowering,5,90,110,not_applicable,50,90,medium,40,80,20,40,60,100,potassium_support,12,25,6,7.5,60,80,bolting,control_temperature
+garlic,Standard,Loamy,fruit_set_or_grain_fill,6,110,130,applicable,40,80,medium,30,60,20,40,60,100,bulb_development,12,25,6,7.5,60,80,bulb_rot,apply_fungicide
+garlic,Standard,Loamy,maturity,7,130,150,applicable,20,40,low,10,20,10,20,20,40,bulb_maturity,12,25,6,7.5,60,80,over_maturity,reduce_irrigation
+garlic,Standard,Loamy,harvest_ready,8,150,180,applicable,10,20,low,0,10,0,10,10,20,quality_maintenance,12,25,6,7.5,60,80,bulb_damage,harvest_carefully
+coriander,Standard,Loamy,planting,1,0,3,applicable,5,15,high,10,20,15,25,10,20,root_development,15,30,6,7.5,60,85,poor_establishment,prepare_seedbed
+coriander,Standard,Loamy,germination,2,3,7,applicable,15,30,medium,10,20,20,40,10,20,root_development,15,30,6,7.5,60,85,poor_emergence,maintain_soil_moisture
+coriander,Standard,Loamy,seedling,3,7,14,applicable,20,40,high,30,60,20,40,20,40,leaf_development,15,30,6,7.5,60,85,damping_off,apply_fungicide
+coriander,Standard,Loamy,vegetative,4,14,35,applicable,40,80,high,60,100,30,60,40,80,leaf_growth,15,30,6,7.5,60,85,nutrient_deficiency,apply_nitrogen_fertilizer
+coriander,Standard,Loamy,flowering,5,35,50,applicable,50,90,medium,40,80,20,40,60,100,flowering_support,15,30,6,7.5,60,85,flower_drop,maintain_moisture
+coriander,Standard,Loamy,fruit_set_or_grain_fill,6,50,70,applicable,40,80,medium,30,60,20,40,60,100,seed_development,15,30,6,7.5,60,85,seed_loss,maintain_irrigation
+coriander,Standard,Loamy,maturity,7,70,90,applicable,20,40,low,10,20,10,20,20,40,seed_maturity,15,30,6,7.5,60,85,over_maturity,reduce_irrigation
+coriander,Standard,Loamy,harvest_ready,8,90,110,applicable,10,20,low,0,10,0,10,10,20,quality_maintenance,15,30,6,7.5,60,85,seed_shattering,harvest_timely
+pumpkin,Standard,Loamy,planting,1,0,5,applicable,5,15,high,10,20,20,40,10,20,root_development,18,30,6,7.5,60,85,poor_establishment,prepare_seedbed
+pumpkin,Standard,Loamy,germination,2,5,10,applicable,15,30,medium,10,20,30,60,10,20,root_development,18,30,6,7.5,60,85,poor_emergence,maintain_soil_moisture
+pumpkin,Standard,Loamy,seedling,3,10,20,applicable,20,40,high,30,60,30,60,20,40,plant_establishment,18,30,6,7.5,60,85,damping_off,apply_fungicide
+pumpkin,Standard,Loamy,vegetative,4,20,50,applicable,40,80,high,80,150,30,60,40,80,vegetative_growth,18,30,6,7.5,60,85,nutrient_deficiency,apply_nitrogen_fertilizer
+pumpkin,Standard,Loamy,flowering,5,50,70,applicable,60,100,medium,40,80,20,40,80,120,flowering_support,18,30,6,7.5,60,85,flower_drop,maintain_moisture
+pumpkin,Standard,Loamy,fruit_set_or_grain_fill,6,70,100,applicable,50,90,medium,40,80,20,40,80,120,fruit_development,18,30,6,7.5,60,85,fruit_rot,apply_fungicide
+pumpkin,Standard,Loamy,maturity,7,100,120,applicable,20,40,low,10,20,10,20,20,40,ripening,18,30,6,7.5,60,85,over_maturity,reduce_irrigation
+pumpkin,Standard,Loamy,harvest_ready,8,120,140,applicable,10,20,low,0,10,0,10,10,20,quality_maintenance,18,30,6,7.5,60,85,fruit_damage,harvest_timely
+amaranth,Standard,Loamy,planting,1,0,3,applicable,5,15,high,10,20,15,25,10,20,root_development,20,30,6,7.5,60,85,poor_establishment,prepare_seedbed
+amaranth,Standard,Loamy,germination,2,3,7,applicable,15,30,medium,10,20,20,40,10,20,root_development,20,30,6,7.5,60,85,poor_emergence,maintain_soil_moisture
+amaranth,Standard,Loamy,seedling,3,7,14,applicable,20,40,high,30,60,20,40,20,40,leaf_development,20,30,6,7.5,60,85,damping_off,apply_fungicide
+amaranth,Standard,Loamy,vegetative,4,14,35,applicable,40,80,high,60,100,30,60,40,80,leaf_growth,20,30,6,7.5,60,85,nutrient_deficiency,apply_nitrogen_fertilizer
+amaranth,Standard,Loamy,flowering,5,35,50,applicable,50,90,medium,40,80,20,40,60,100,flowering_support,20,30,6,7.5,60,85,flower_drop,maintain_moisture
+amaranth,Standard,Loamy,fruit_set_or_grain_fill,6,50,70,applicable,40,80,medium,30,60,20,40,60,100,seed_development,20,30,6,7.5,60,85,seed_loss,maintain_irrigation
+amaranth,Standard,Loamy,maturity,7,70,90,applicable,20,40,low,10,20,10,20,20,40,seed_maturity,20,30,6,7.5,60,85,over_maturity,reduce_irrigation
+amaranth,Standard,Loamy,harvest_ready,8,90,110,applicable,10,20,low,0,10,0,10,10,20,quality_maintenance,20,30,6,7.5,60,85,seed_shattering,harvest_timely
+cowpeas,Standard,Sandy Loam,planting,1,0,5,applicable,5,15,high,0,10,20,40,10,20,root_development,20,30,5.5,7.5,50,80,poor_establishment,prepare_seedbed
+cowpeas,Standard,Sandy Loam,germination,2,5,10,applicable,15,30,medium,0,10,30,60,10,20,root_development,20,30,5.5,7.5,50,80,poor_emergence,maintain_soil_moisture
+cowpeas,Standard,Sandy Loam,seedling,3,10,20,applicable,20,40,high,10,30,30,60,20,40,plant_establishment,20,30,5.5,7.5,50,80,damping_off,apply_fungicide
+cowpeas,Standard,Sandy Loam,vegetative,4,20,50,applicable,40,80,high,20,50,30,60,40,80,vegetative_growth,20,30,5.5,7.5,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+cowpeas,Standard,Sandy Loam,flowering,5,50,70,applicable,60,100,medium,20,50,20,40,60,100,flowering_support,20,30,5.5,7.5,50,80,flower_drop,maintain_moisture
+cowpeas,Standard,Sandy Loam,fruit_set_or_grain_fill,6,70,90,applicable,50,90,medium,20,50,20,40,60,100,pod_development,20,30,5.5,7.5,50,80,pod_rot,apply_fungicide
+cowpeas,Standard,Sandy Loam,maturity,7,90,110,applicable,20,40,low,0,10,10,20,20,40,pod_maturity,20,30,5.5,7.5,50,80,over_maturity,reduce_irrigation
+cowpeas,Standard,Sandy Loam,harvest_ready,8,110,130,applicable,10,20,low,0,10,0,10,10,20,quality_maintenance,20,30,5.5,7.5,50,80,pod_shattering,harvest_timely
+green_gram,Standard,Sandy Loam,planting,1,0,5,applicable,5,15,high,0,10,20,40,10,20,root_development,20,30,5.5,7.5,50,80,poor_establishment,prepare_seedbed
+green_gram,Standard,Sandy Loam,germination,2,5,10,applicable,15,30,medium,0,10,30,60,10,20,root_development,20,30,5.5,7.5,50,80,poor_emergence,maintain_soil_moisture
+green_gram,Standard,Sandy Loam,seedling,3,10,20,applicable,20,40,high,10,30,30,60,20,40,plant_establishment,20,30,5.5,7.5,50,80,damping_off,apply_fungicide
+green_gram,Standard,Sandy Loam,vegetative,4,20,45,applicable,40,80,high,20,50,30,60,40,80,vegetative_growth,20,30,5.5,7.5,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+green_gram,Standard,Sandy Loam,flowering,5,45,60,applicable,60,100,medium,20,50,20,40,60,100,flowering_support,20,30,5.5,7.5,50,80,flower_drop,maintain_moisture
+green_gram,Standard,Sandy Loam,fruit_set_or_grain_fill,6,60,80,applicable,50,90,medium,20,50,20,40,60,100,pod_development,20,30,5.5,7.5,50,80,pod_rot,apply_fungicide
+green_gram,Standard,Sandy Loam,maturity,7,80,100,applicable,20,40,low,0,10,10,20,20,40,pod_maturity,20,30,5.5,7.5,50,80,over_maturity,reduce_irrigation
+green_gram,Standard,Sandy Loam,harvest_ready,8,100,120,applicable,10,20,low,0,10,0,10,10,20,quality_maintenance,20,30,5.5,7.5,50,80,pod_shattering,harvest_timely
+pigeon_peas,Standard,Sandy Loam,planting,1,0,5,applicable,5,15,high,0,10,20,40,10,20,root_development,20,32,5.5,7.5,50,85,poor_establishment,prepare_seedbed
+pigeon_peas,Standard,Sandy Loam,germination,2,5,10,applicable,15,30,medium,0,10,30,60,10,20,root_development,20,32,5.5,7.5,50,85,poor_emergence,maintain_soil_moisture
+pigeon_peas,Standard,Sandy Loam,seedling,3,10,20,applicable,20,40,high,10,30,30,60,20,40,plant_establishment,20,32,5.5,7.5,50,85,damping_off,apply_fungicide
+pigeon_peas,Standard,Sandy Loam,vegetative,4,20,90,applicable,40,80,high,20,50,30,60,40,80,vegetative_growth,20,32,5.5,7.5,50,85,nutrient_deficiency,apply_nitrogen_fertilizer
+pigeon_peas,Standard,Sandy Loam,flowering,5,90,120,applicable,60,100,medium,20,50,20,40,60,100,flowering_support,20,32,5.5,7.5,50,85,flower_drop,maintain_moisture
+pigeon_peas,Standard,Sandy Loam,fruit_set_or_grain_fill,6,120,160,applicable,50,90,medium,20,50,20,40,60,100,pod_development,20,32,5.5,7.5,50,85,pod_rot,apply_fungicide
+pigeon_peas,Standard,Sandy Loam,maturity,7,160,200,applicable,20,40,low,0,10,10,20,20,40,pod_maturity,20,32,5.5,7.5,50,85,over_maturity,reduce_irrigation
+pigeon_peas,Standard,Sandy Loam,harvest_ready,8,200,240,applicable,10,20,low,0,10,0,10,10,20,quality_maintenance,20,32,5.5,7.5,50,85,pod_shattering,harvest_timely
+bambara_nuts,Standard,Sandy,planting,1,0,5,applicable,5,15,high,0,10,20,40,10,20,root_development,20,30,5.5,7.5,50,80,poor_establishment,prepare_seedbed
+bambara_nuts,Standard,Sandy,germination,2,5,10,applicable,15,30,medium,0,10,30,60,10,20,root_development,20,30,5.5,7.5,50,80,poor_emergence,maintain_soil_moisture
+bambara_nuts,Standard,Sandy,seedling,3,10,20,applicable,20,40,high,10,30,30,60,20,40,plant_establishment,20,30,5.5,7.5,50,80,damping_off,apply_fungicide
+bambara_nuts,Standard,Sandy,vegetative,4,20,50,applicable,40,80,high,20,50,30,60,40,80,vegetative_growth,20,30,5.5,7.5,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+bambara_nuts,Standard,Sandy,flowering,5,50,70,applicable,60,100,medium,20,50,20,40,60,100,flowering_support,20,30,5.5,7.5,50,80,flower_drop,maintain_moisture
+bambara_nuts,Standard,Sandy,fruit_set_or_grain_fill,6,70,100,applicable,50,90,medium,20,50,20,40,60,100,pod_development,20,30,5.5,7.5,50,80,pod_rot,apply_fungicide
+bambara_nuts,Standard,Sandy,maturity,7,100,130,applicable,20,40,low,0,10,10,20,20,40,pod_maturity,20,30,5.5,7.5,50,80,over_maturity,reduce_irrigation
+bambara_nuts,Standard,Sandy,harvest_ready,8,130,160,applicable,10,20,low,0,10,0,10,10,20,quality_maintenance,20,30,5.5,7.5,50,80,pod_shattering,harvest_timely
+groundnuts,Standard,Sandy Loam,planting,1,0,5,applicable,5,15,high,0,10,20,40,10,20,root_development,20,30,5.5,7.5,50,85,poor_establishment,prepare_seedbed
+groundnuts,Standard,Sandy Loam,germination,2,5,10,applicable,15,30,medium,0,10,30,60,10,20,root_development,20,30,5.5,7.5,50,85,poor_emergence,maintain_soil_moisture
+groundnuts,Standard,Sandy Loam,seedling,3,10,20,applicable,20,40,high,10,30,30,60,20,40,plant_establishment,20,30,5.5,7.5,50,85,damping_off,apply_fungicide
+groundnuts,Standard,Sandy Loam,vegetative,4,20,50,applicable,40,80,high,20,50,30,60,40,80,vegetative_growth,20,30,5.5,7.5,50,85,nutrient_deficiency,apply_nitrogen_fertilizer
+groundnuts,Standard,Sandy Loam,flowering,5,50,70,applicable,60,100,medium,20,50,20,40,60,100,flowering_support,20,30,5.5,7.5,50,85,flower_drop,maintain_moisture
+groundnuts,Standard,Sandy Loam,fruit_set_or_grain_fill,6,70,100,applicable,50,90,medium,20,50,20,40,60,100,pod_development,20,30,5.5,7.5,50,85,pod_rot,apply_fungicide
+groundnuts,Standard,Sandy Loam,maturity,7,100,120,applicable,20,40,low,0,10,10,20,20,40,pod_maturity,20,30,5.5,7.5,50,85,over_maturity,reduce_irrigation
+groundnuts,Standard,Sandy Loam,harvest_ready,8,120,150,applicable,10,20,low,0,10,0,10,10,20,quality_maintenance,20,30,5.5,7.5,50,85,pod_damage,harvest_carefully
+Soybeans,Standard,Loamy,planting,1,0,5,applicable,10,20,high,5,10,10,20,5,10,root_establishment,20,30,5.5,7,60,85,poor_emergence,ensure_proper_seed_depth
+Soybeans,Standard,Loamy,germination,2,5,10,applicable,20,40,medium,5,15,20,30,10,20,root_development,20,30,5.5,7,60,85,poor_germination,maintain_soil_moisture
+Soybeans,Standard,Loamy,seedling,3,10,20,applicable,30,60,high,15,30,15,25,15,25,leaf_development,20,30,5.5,7,60,85,damping_off,apply_fungicide
+Soybeans,Standard,Loamy,vegetative,4,20,45,applicable,60,120,high,40,80,20,40,30,60,leaf_growth,20,30,5.5,7,60,85,weed_competition,regular_weeding
+Soybeans,Standard,Loamy,flowering,5,45,60,applicable,80,140,medium,20,40,15,30,60,90,reproductive_support,20,30,5.5,7,60,85,flower_drop,ensure_water_supply
+Soybeans,Standard,Loamy,fruit_set_or_grain_fill,6,60,90,applicable,70,120,medium,10,20,10,20,70,100,grain_development,20,30,5.5,7,60,85,pod_abortions,apply_potassium_fertilizer
+Soybeans,Standard,Loamy,maturity,7,90,110,applicable,20,40,low,5,10,5,10,10,20,final_development,20,30,5.5,7,60,85,shattering,reduce_irrigation
+Soybeans,Standard,Loamy,harvest_ready,8,110,120,applicable,10,20,low,0,0,0,0,0,0,harvest,20,30,5.5,7,60,85,delayed_harvest,harvest_timely
+Sunflower,Standard,Loamy,planting,1,0,5,applicable,10,20,high,5,10,10,20,5,10,root_establishment,15,30,6,7.5,50,80,poor_emergence,ensure_proper_seed_depth
+Sunflower,Standard,Loamy,germination,2,5,10,applicable,20,40,medium,5,15,20,30,10,20,root_development,15,30,6,7.5,50,80,poor_germination,maintain_soil_moisture
+Sunflower,Standard,Loamy,seedling,3,10,20,applicable,30,60,high,15,30,15,25,15,25,leaf_development,15,30,6,7.5,50,80,damping_off,apply_fungicide
+Sunflower,Standard,Loamy,vegetative,4,20,50,applicable,60,120,high,50,100,20,40,30,60,leaf_growth,15,30,6,7.5,50,80,weed_competition,regular_weeding
+Sunflower,Standard,Loamy,flowering,5,50,70,applicable,80,150,medium,20,40,15,30,60,100,reproductive_support,15,30,6,7.5,50,80,flower_drop,ensure_water_supply
+Sunflower,Standard,Loamy,fruit_set_or_grain_fill,6,70,100,applicable,70,120,medium,10,20,10,20,80,120,seed_development,15,30,6,7.5,50,80,poor_seed_fill,apply_potassium_fertilizer
+Sunflower,Standard,Loamy,maturity,7,100,120,applicable,20,40,low,5,10,5,10,10,20,final_development,15,30,6,7.5,50,80,lodging,reduce_irrigation
+Sunflower,Standard,Loamy,harvest_ready,8,120,140,applicable,10,20,low,0,0,0,0,0,0,harvest,15,30,6,7.5,50,80,delayed_harvest,harvest_timely
+Sesame,Standard,Sandy Loam,planting,1,0,5,applicable,10,20,high,5,10,10,20,5,10,root_establishment,25,35,5.5,7.5,40,70,poor_emergence,ensure_proper_seed_depth
+Sesame,Standard,Sandy Loam,germination,2,5,10,applicable,20,40,medium,5,15,20,30,10,20,root_development,25,35,5.5,7.5,40,70,poor_germination,maintain_soil_moisture
+Sesame,Standard,Sandy Loam,seedling,3,10,20,applicable,30,60,high,15,25,15,25,15,25,leaf_development,25,35,5.5,7.5,40,70,damping_off,apply_fungicide
+Sesame,Standard,Sandy Loam,vegetative,4,20,45,applicable,50,100,high,40,70,20,40,30,60,leaf_growth,25,35,5.5,7.5,40,70,weed_competition,regular_weeding
+Sesame,Standard,Sandy Loam,flowering,5,45,60,applicable,70,120,medium,20,30,15,25,60,90,reproductive_support,25,35,5.5,7.5,40,70,flower_drop,ensure_water_supply
+Sesame,Standard,Sandy Loam,fruit_set_or_grain_fill,6,60,90,applicable,60,100,medium,10,20,10,20,70,100,seed_development,25,35,5.5,7.5,40,70,pod_shattering,apply_potassium_fertilizer
+Sesame,Standard,Sandy Loam,maturity,7,90,110,applicable,20,40,low,5,10,5,10,10,20,final_development,25,35,5.5,7.5,40,70,shattering,reduce_irrigation
+Sesame,Standard,Sandy Loam,harvest_ready,8,110,120,applicable,10,20,low,0,0,0,0,0,0,harvest,25,35,5.5,7.5,40,70,delayed_harvest,harvest_timely
+Coffee,arabica,Loamy,planting,1,0,30,applicable,20,40,high,5,10,10,20,5,10,root_establishment,15,24,5,6.5,60,85,poor_establishment,ensure_shade_and_spacing
+Coffee,arabica,Loamy,germination,2,30,60,applicable,30,60,medium,5,15,20,30,10,20,root_development,15,24,5,6.5,60,85,poor_germination,maintain_soil_moisture
+Coffee,arabica,Loamy,seedling,3,60,120,applicable,40,80,high,20,40,20,30,20,40,leaf_development,15,24,5,6.5,60,85,damping_off,apply_fungicide
+Coffee,arabica,Loamy,vegetative,4,120,365,applicable,80,150,high,60,120,30,60,40,80,canopy_growth,15,24,5,6.5,60,85,weed_competition,regular_weeding
+Coffee,arabica,Loamy,flowering,5,365,420,applicable,100,180,medium,30,60,20,40,80,120,reproductive_support,15,24,5,6.5,60,85,flower_drop,ensure_irrigation
+Coffee,arabica,Loamy,fruit_set_or_grain_fill,6,420,600,applicable,90,160,medium,20,40,20,30,90,140,bean_development,15,24,5,6.5,60,85,berry_drop,apply_potassium_fertilizer
+Coffee,arabica,Loamy,maturity,7,600,720,applicable,40,80,low,10,20,10,20,20,40,final_development,15,24,5,6.5,60,85,pest_attack,monitor_crop
+Coffee,arabica,Loamy,harvest_ready,8,720,900,applicable,20,40,low,0,0,0,0,0,0,harvest,15,24,5,6.5,60,85,overripening,harvest_timely
+Tea,Standard,Acidic Loamy,planting,1,0,30,applicable,30,60,high,5,10,10,20,5,10,root_establishment,18,25,4.5,5.5,70,90,poor_establishment,ensure_shade_and_spacing
+Tea,Standard,Acidic Loamy,germination,2,30,60,applicable,40,80,medium,5,15,20,30,10,20,root_development,18,25,4.5,5.5,70,90,poor_germination,maintain_soil_moisture
+Tea,Standard,Acidic Loamy,seedling,3,60,120,applicable,50,100,high,20,40,20,30,20,40,leaf_development,18,25,4.5,5.5,70,90,damping_off,apply_fungicide
+Tea,Standard,Acidic Loamy,vegetative,4,120,365,applicable,100,180,high,80,150,30,60,50,100,leaf_growth,18,25,4.5,5.5,70,90,weed_competition,regular_weeding
+Tea,Standard,Acidic Loamy,flowering,5,365,420,not_applicable,100,180,medium,40,80,20,40,80,120,reproductive_support,18,25,4.5,5.5,70,90,flower_drop,ensure_irrigation
+Tea,Standard,Acidic Loamy,fruit_set_or_grain_fill,6,420,600,not_applicable,90,160,medium,30,60,20,40,90,140,leaf_quality,18,25,4.5,5.5,70,90,leaf_quality_loss,apply_potassium_fertilizer
+Tea,Standard,Acidic Loamy,maturity,7,600,720,applicable,60,100,low,20,40,10,20,30,60,leaf_maturity,18,25,4.5,5.5,70,90,pest_attack,monitor_crop
+Tea,Standard,Acidic Loamy,harvest_ready,8,720,900,applicable,40,80,low,0,0,0,0,0,0,harvest,18,25,4.5,5.5,70,90,delayed_plucking,harvest_regularly
+Sugarcane,Standard,Loamy,planting,1,0,30,applicable,20,40,high,10,20,15,25,10,20,root_establishment,21,30,6,7.5,60,90,poor_sett_establishment,use_healthy_setts
+Sugarcane,Standard,Loamy,germination,2,30,60,applicable,40,80,medium,10,20,20,40,20,40,root_development,21,30,6,7.5,60,90,poor_germination,maintain_soil_moisture
+Sugarcane,Standard,Loamy,seedling,3,60,120,applicable,60,120,high,30,60,20,40,30,60,early_growth,21,30,6,7.5,60,90,damping_off,apply_fungicide
+Sugarcane,Standard,Loamy,vegetative,4,120,270,applicable,120,200,high,100,200,40,80,80,150,stem_elongation,21,30,6,7.5,60,90,weed_competition,regular_weeding
+Sugarcane,Standard,Loamy,flowering,5,270,300,not_applicable,150,250,medium,50,100,30,60,100,180,reproductive_support,21,30,6,7.5,60,90,flowering_loss,ensure_irrigation
+Sugarcane,Standard,Loamy,fruit_set_or_grain_fill,6,300,360,not_applicable,120,200,medium,30,60,20,40,120,200,sucrose_accumulation,21,30,6,7.5,60,90,low_sugar_content,apply_potassium_fertilizer
+Sugarcane,Standard,Loamy,maturity,7,360,450,applicable,40,80,low,20,40,10,20,40,80,ripening,21,30,6,7.5,60,90,pest_attack,monitor_crop
+Sugarcane,Standard,Loamy,harvest_ready,8,450,540,applicable,20,40,low,0,0,0,0,0,0,harvest,21,30,6,7.5,60,90,overmaturity,harvest_timely
+Cotton,Standard,Loamy,planting,1,0,7,applicable,10,20,high,10,20,15,25,10,20,root_establishment,18,32,5.5,7.5,50,80,poor_emergence,use_quality_seed
+Cotton,Standard,Loamy,germination,2,7,14,applicable,20,40,medium,10,20,20,40,20,40,root_development,18,32,5.5,7.5,50,80,poor_germination,maintain_soil_moisture
+Cotton,Standard,Loamy,seedling,3,14,30,applicable,30,60,high,20,40,20,30,20,40,leaf_development,18,32,5.5,7.5,50,80,damping_off,apply_fungicide
+Cotton,Standard,Loamy,vegetative,4,30,70,applicable,60,120,high,80,150,30,60,40,80,canopy_growth,18,32,5.5,7.5,50,80,weed_competition,regular_weeding
+Cotton,Standard,Loamy,flowering,5,70,100,applicable,80,150,medium,40,80,20,40,80,120,boll_formation,18,32,5.5,7.5,50,80,flower_drop,ensure_irrigation
+Cotton,Standard,Loamy,fruit_set_or_grain_fill,6,100,140,applicable,70,120,medium,30,60,20,40,100,150,fiber_development,18,32,5.5,7.5,50,80,boll_shedding,apply_potassium_fertilizer
+Cotton,Standard,Loamy,maturity,7,140,170,applicable,30,60,low,20,40,10,20,40,80,boll_opening,18,32,5.5,7.5,50,80,pest_attack,monitor_crop
+Cotton,Standard,Loamy,harvest_ready,8,170,200,applicable,10,20,low,0,0,0,0,0,0,harvest,18,32,5.5,7.5,50,80,delayed_picking,harvest_timely
+Macadamia,Standard,Loamy,planting,1,0,30,applicable,20,40,high,10,20,15,25,10,20,root_establishment,18,30,5,6.5,60,85,poor_establishment,use_healthy_seedlings
+Macadamia,Standard,Loamy,germination,2,30,90,applicable,40,80,medium,10,20,20,40,20,40,root_development,18,30,5,6.5,60,85,slow_germination,maintain_moisture
+Macadamia,Standard,Loamy,seedling,3,90,180,applicable,60,100,high,20,40,20,40,20,40,early_growth,18,30,5,6.5,60,85,damping_off,apply_fungicide
+Macadamia,Standard,Loamy,vegetative,4,180,720,applicable,100,180,high,60,120,30,60,40,80,canopy_growth,18,30,5,6.5,60,85,weed_competition,regular_weeding
+Macadamia,Standard,Loamy,flowering,5,720,840,applicable,120,200,medium,40,80,20,40,80,120,flowering_support,18,30,5,6.5,60,85,flower_drop,ensure_irrigation
+Macadamia,Standard,Loamy,fruit_set_or_grain_fill,6,840,1080,applicable,100,180,medium,30,60,20,40,100,150,nut_development,18,30,5,6.5,60,85,nut_drop,apply_potassium_fertilizer
+Macadamia,Standard,Loamy,maturity,7,1080,1260,applicable,60,100,low,20,40,10,20,40,80,nut_maturity,18,30,5,6.5,60,85,pest_attack,monitor_crop
+Macadamia,Standard,Loamy,harvest_ready,8,1260,1440,applicable,40,80,low,0,0,0,0,0,0,harvest,18,30,5,6.5,60,85,delayed_harvest,harvest_timely
+Pyrethrum,Standard,Loamy,planting,1,0,7,applicable,10,20,high,10,20,15,25,10,20,root_establishment,15,22,5.5,6.5,70,90,poor_emergence,use_quality_seed
+Pyrethrum,Standard,Loamy,germination,2,7,14,applicable,20,40,medium,10,20,20,40,20,40,root_development,15,22,5.5,6.5,70,90,poor_germination,maintain_soil_moisture
+Pyrethrum,Standard,Loamy,seedling,3,14,30,applicable,30,60,high,20,40,20,30,20,40,leaf_development,15,22,5.5,6.5,70,90,damping_off,apply_fungicide
+Pyrethrum,Standard,Loamy,vegetative,4,30,120,applicable,60,120,high,60,120,30,60,40,80,leaf_growth,15,22,5.5,6.5,70,90,weed_competition,regular_weeding
+Pyrethrum,Standard,Loamy,flowering,5,120,180,applicable,80,150,medium,30,60,20,40,80,120,flower_production,15,22,5.5,6.5,70,90,flower_drop,ensure_irrigation
+Pyrethrum,Standard,Loamy,fruit_set_or_grain_fill,6,180,240,not_applicable,70,120,medium,20,40,20,30,80,120,flower_quality,15,22,5.5,6.5,70,90,quality_loss,apply_potassium_fertilizer
+Pyrethrum,Standard,Loamy,maturity,7,240,300,applicable,40,80,low,10,20,10,20,40,80,flower_maturity,15,22,5.5,6.5,70,90,pest_attack,monitor_crop
+Pyrethrum,Standard,Loamy,harvest_ready,8,300,360,applicable,20,40,low,0,0,0,0,0,0,harvest,15,22,5.5,6.5,70,90,delayed_harvest,harvest_timely
+Napier Grass,Standard,Loamy,planting,1,0,7,applicable,20,40,high,10,20,15,25,10,20,root_establishment,18,30,5.5,7.5,60,85,poor_establishment,use_healthy_cuttings
+Napier Grass,Standard,Loamy,germination,2,7,21,applicable,40,80,medium,10,20,20,40,20,40,root_development,18,30,5.5,7.5,60,85,poor_sprouting,maintain_soil_moisture
+Napier Grass,Standard,Loamy,seedling,3,21,45,applicable,60,120,high,20,40,20,40,20,40,early_growth,18,30,5.5,7.5,60,85,damping_off,apply_fungicide
+Napier Grass,Standard,Loamy,vegetative,4,45,120,applicable,120,200,high,100,200,40,80,60,120,biomass_growth,18,30,5.5,7.5,60,85,weed_competition,regular_weeding
+Napier Grass,Standard,Loamy,flowering,5,120,150,not_applicable,120,200,medium,60,120,30,60,80,140,biomass_support,18,30,5.5,7.5,60,85,moisture_stress,ensure_irrigation
+Napier Grass,Standard,Loamy,fruit_set_or_grain_fill,6,150,180,not_applicable,100,180,medium,40,80,20,40,80,140,leaf_quality,18,30,5.5,7.5,60,85,quality_loss,apply_potassium_fertilizer
+Napier Grass,Standard,Loamy,maturity,7,180,210,applicable,60,100,low,20,40,10,20,40,80,forage_maturity,18,30,5.5,7.5,60,85,overmaturity,harvest_early
+Napier Grass,Standard,Loamy,harvest_ready,8,210,240,applicable,40,80,low,0,0,0,0,0,0,harvest,18,30,5.5,7.5,60,85,delayed_cutting,harvest_timely
+Lucerne,alfalfa,Loamy,planting,1,0,7,applicable,10,20,high,5,10,15,25,10,20,root_establishment,15,25,6.5,7.5,50,80,poor_emergence,use_quality_seed
+Lucerne,alfalfa,Loamy,germination,2,7,14,applicable,20,40,medium,5,15,20,40,20,40,root_development,15,25,6.5,7.5,50,80,poor_germination,maintain_soil_moisture
+Lucerne,alfalfa,Loamy,seedling,3,14,30,applicable,30,60,high,15,30,20,30,20,40,leaf_development,15,25,6.5,7.5,50,80,damping_off,apply_fungicide
+Lucerne,alfalfa,Loamy,vegetative,4,30,90,applicable,60,120,high,40,80,30,60,40,80,biomass_growth,15,25,6.5,7.5,50,80,weed_competition,regular_weeding
+Lucerne,alfalfa,Loamy,flowering,5,90,120,applicable,80,140,medium,20,40,20,40,60,100,flowering_support,15,25,6.5,7.5,50,80,flower_drop,ensure_irrigation
+Lucerne,alfalfa,Loamy,fruit_set_or_grain_fill,6,120,150,applicable,70,120,medium,10,20,20,30,80,120,seed_development,15,25,6.5,7.5,50,80,seed_loss,apply_potassium_fertilizer
+Lucerne,alfalfa,Loamy,maturity,7,150,180,applicable,40,80,low,5,10,10,20,40,80,forage_maturity,15,25,6.5,7.5,50,80,overmaturity,harvest_early
+Lucerne,alfalfa,Loamy,harvest_ready,8,180,210,applicable,20,40,low,0,0,0,0,0,0,harvest,15,25,6.5,7.5,50,80,delayed_cutting,harvest_timely
+Cotton,Standard,Sandy,planting,1,0,7,applicable,10,20,high,10,20,15,25,10,20,root_establishment,18,32,5.5,7.5,50,80,poor_emergence,use_quality_seed
+Cotton,Standard,Sandy,germination,2,7,14,applicable,20,40,medium,10,20,20,40,20,40,root_development,18,32,5.5,7.5,50,80,poor_germination,maintain_soil_moisture
+Cotton,Standard,Sandy,seedling,3,14,30,applicable,30,60,high,20,40,20,30,20,40,leaf_development,18,32,5.5,7.5,50,80,damping_off,apply_fungicide
+Cotton,Standard,Sandy,vegetative,4,30,70,applicable,60,120,high,80,150,30,60,40,80,canopy_growth,18,32,5.5,7.5,50,80,weed_competition,regular_weeding
+Cotton,Standard,Sandy,flowering,5,70,100,applicable,80,150,medium,40,80,20,40,80,120,boll_formation,18,32,5.5,7.5,50,80,flower_drop,ensure_irrigation
+Cotton,Standard,Sandy,fruit_set_or_grain_fill,6,100,140,applicable,70,120,medium,30,60,20,40,100,150,fiber_development,18,32,5.5,7.5,50,80,boll_shedding,apply_potassium_fertilizer
+Cotton,Standard,Sandy,maturity,7,140,170,applicable,30,60,low,20,40,10,20,40,80,boll_opening,18,32,5.5,7.5,50,80,pest_attack,monitor_crop
+Cotton,Standard,Sandy,harvest_ready,8,170,200,applicable,10,20,low,0,0,0,0,0,0,harvest,18,32,5.5,7.5,50,80,delayed_picking,harvest_timely
+Cotton,Standard,Clay,planting,1,0,7,applicable,10,20,high,10,20,15,25,10,20,root_establishment,18,32,5.5,8,55,85,poor_emergence,use_quality_seed
+Cotton,Standard,Clay,germination,2,7,14,applicable,20,40,medium,10,20,20,40,20,40,root_development,18,32,5.5,8,55,85,poor_germination,maintain_soil_moisture
+Cotton,Standard,Clay,seedling,3,14,30,applicable,30,60,high,20,40,20,30,20,40,leaf_development,18,32,5.5,8,55,85,damping_off,apply_fungicide
+Cotton,Standard,Clay,vegetative,4,30,70,applicable,60,120,high,80,150,30,60,40,80,canopy_growth,18,32,5.5,8,55,85,weed_competition,regular_weeding
+Cotton,Standard,Clay,flowering,5,70,100,applicable,80,150,medium,40,80,20,40,80,120,boll_formation,18,32,5.5,8,55,85,flower_drop,ensure_irrigation
+Cotton,Standard,Clay,fruit_set_or_grain_fill,6,100,140,applicable,70,120,medium,30,60,20,40,100,150,fiber_development,18,32,5.5,8,55,85,boll_shedding,apply_potassium_fertilizer
+Cotton,Standard,Clay,maturity,7,140,170,applicable,30,60,low,20,40,10,20,40,80,boll_opening,18,32,5.5,8,55,85,pest_attack,monitor_crop
+Cotton,Standard,Clay,harvest_ready,8,170,200,applicable,10,20,low,0,0,0,0,0,0,harvest,18,32,5.5,8,55,85,delayed_picking,harvest_timely
+Cotton,Standard,Silt,planting,1,0,7,applicable,10,20,high,10,20,15,25,10,20,root_establishment,18,32,5.5,7.5,50,80,poor_emergence,use_quality_seed
+Cotton,Standard,Silt,germination,2,7,14,applicable,20,40,medium,10,20,20,40,20,40,root_development,18,32,5.5,7.5,50,80,poor_germination,maintain_soil_moisture
+Cotton,Standard,Silt,seedling,3,14,30,applicable,30,60,high,20,40,20,30,20,40,leaf_development,18,32,5.5,7.5,50,80,damping_off,apply_fungicide
+Cotton,Standard,Silt,vegetative,4,30,70,applicable,60,120,high,80,150,30,60,40,80,canopy_growth,18,32,5.5,7.5,50,80,weed_competition,regular_weeding
+Cotton,Standard,Silt,flowering,5,70,100,applicable,80,150,medium,40,80,20,40,80,120,boll_formation,18,32,5.5,7.5,50,80,flower_drop,ensure_irrigation
+Cotton,Standard,Silt,fruit_set_or_grain_fill,6,100,140,applicable,70,120,medium,30,60,20,40,100,150,fiber_development,18,32,5.5,7.5,50,80,boll_shedding,apply_potassium_fertilizer
+Cotton,Standard,Silt,maturity,7,140,170,applicable,30,60,low,20,40,10,20,40,80,boll_opening,18,32,5.5,7.5,50,80,pest_attack,monitor_crop
+Cotton,Standard,Silt,harvest_ready,8,170,200,applicable,10,20,low,0,0,0,0,0,0,harvest,18,32,5.5,7.5,50,80,delayed_picking,harvest_timely
+Soybean,Standard,Loamy,planting,1,0,7,applicable,10,20,high,5,10,15,25,10,20,root_establishment,20,30,5.5,7,60,85,poor_emergence,use_quality_seed
+Soybean,Standard,Loamy,germination,2,7,14,applicable,20,40,medium,5,15,20,40,20,40,root_development,20,30,5.5,7,60,85,poor_germination,maintain_soil_moisture
+Soybean,Standard,Loamy,seedling,3,14,30,applicable,30,60,high,10,20,20,30,20,40,leaf_development,20,30,5.5,7,60,85,damping_off,apply_fungicide
+Soybean,Standard,Loamy,vegetative,4,30,60,applicable,60,120,high,20,40,30,60,40,80,nitrogen_fixation,20,30,5.5,7,60,85,weed_competition,regular_weeding
+Soybean,Standard,Loamy,flowering,5,60,80,applicable,80,140,medium,10,20,20,40,60,100,flowering_support,20,30,5.5,7,60,85,flower_drop,ensure_irrigation
+Soybean,Standard,Loamy,fruit_set_or_grain_fill,6,80,110,applicable,70,120,medium,10,20,20,30,80,120,pod_filling,20,30,5.5,7,60,85,pod_abortion,apply_potassium_fertilizer
+Soybean,Standard,Loamy,maturity,7,110,130,applicable,30,60,low,5,10,10,20,40,80,pod_maturity,20,30,5.5,7,60,85,pest_attack,monitor_crop
+Soybean,Standard,Loamy,harvest_ready,8,130,150,applicable,10,20,low,0,0,0,0,0,0,harvest,20,30,5.5,7,60,85,shattering,harvest_timely
+Coffee,robusta,Clay Loam,planting,1,0,30,applicable,20,40,high,10,20,15,25,10,20,root_establishment,18,30,5,7,70,90,poor_establishment,use_healthy_seedlings
+Coffee,robusta,Clay Loam,germination,2,30,90,applicable,40,80,medium,10,20,20,40,20,40,root_development,18,30,5,7,70,90,slow_germination,maintain_moisture
+Coffee,robusta,Clay Loam,seedling,3,90,180,applicable,60,100,high,20,40,20,40,20,40,early_growth,18,30,5,7,70,90,damping_off,apply_fungicide
+Coffee,robusta,Clay Loam,vegetative,4,180,720,applicable,100,180,high,60,120,30,60,40,80,canopy_growth,18,30,5,7,70,90,weed_competition,regular_weeding
+Coffee,robusta,Clay Loam,flowering,5,720,840,applicable,120,200,medium,40,80,20,40,80,120,flowering_support,18,30,5,7,70,90,flower_drop,ensure_irrigation
+Coffee,robusta,Clay Loam,fruit_set_or_grain_fill,6,840,1080,applicable,100,180,medium,30,60,20,40,100,150,berry_development,18,30,5,7,70,90,fruit_drop,apply_potassium_fertilizer
+Coffee,robusta,Clay Loam,maturity,7,1080,1260,applicable,60,100,low,20,40,10,20,40,80,berry_maturity,18,30,5,7,70,90,pest_attack,monitor_crop
+Coffee,robusta,Clay Loam,harvest_ready,8,1260,1440,applicable,40,80,low,0,0,0,0,0,0,harvest,18,30,5,7,70,90,overripening,harvest_timely
+Sugarcane,Standard,Black Cotton Soil,planting,1,0,14,applicable,20,40,high,20,40,20,40,20,40,root_establishment,21,30,6,8,60,90,poor_sett_sprouting,use_healthy_setts
+Sugarcane,Standard,Black Cotton Soil,germination,2,14,30,applicable,40,80,medium,20,40,40,60,20,40,root_development,21,30,6,8,60,90,poor_germination,maintain_soil_moisture
+Sugarcane,Standard,Black Cotton Soil,seedling,3,30,60,applicable,60,100,high,40,80,20,40,40,80,early_growth,21,30,6,8,60,90,weed_competition,early_weeding
+Sugarcane,Standard,Black Cotton Soil,vegetative,4,60,210,applicable,120,250,high,100,200,40,80,80,160,rapid_growth,21,30,6,8,60,90,nutrient_deficiency,apply_nitrogen_fertilizer
+Sugarcane,Standard,Black Cotton Soil,flowering,5,210,270,not_applicable,100,200,medium,60,120,40,80,120,200,reproductive_transition,21,30,6,8,60,90,flowering_loss,maintain_irrigation
+Sugarcane,Standard,Black Cotton Soil,fruit_set_or_grain_fill,6,270,330,applicable,100,200,medium,40,80,20,40,120,200,sucrose_accumulation,21,30,6,8,60,90,low_sugar_content,optimize_water_supply
+Sugarcane,Standard,Black Cotton Soil,maturity,7,330,420,applicable,40,80,low,20,40,10,20,40,80,ripening,21,30,6,8,60,90,overripening,reduce_irrigation
+Sugarcane,Standard,Black Cotton Soil,harvest_ready,8,420,480,applicable,20,40,low,0,20,0,10,20,40,harvest_quality,21,30,6,8,60,90,sugar_loss,timely_harvest
+Tomato,Cherry,Sandy Loam,planting,1,0,7,applicable,10,20,high,10,20,15,30,10,20,root_establishment,18,30,5.5,7.5,60,85,poor_establishment,prepare_seedbed
+Tomato,Cherry,Sandy Loam,germination,2,7,14,applicable,20,40,medium,10,20,30,50,10,20,root_development,18,30,5.5,7.5,60,85,poor_emergence,maintain_soil_moisture
+Tomato,Cherry,Sandy Loam,seedling,3,14,30,applicable,30,60,high,20,40,20,40,20,40,balanced_growth,18,30,5.5,7.5,60,85,seedling_damping_off,apply_fungicide
+Tomato,Cherry,Sandy Loam,vegetative,4,30,60,applicable,60,120,high,80,150,30,60,40,80,leaf_growth,18,30,5.5,7.5,60,85,nutrient_deficiency,apply_nitrogen_fertilizer
+Tomato,Cherry,Sandy Loam,flowering,5,60,80,applicable,80,150,medium,40,80,20,40,80,150,flowering_support,18,30,5.5,7.5,60,85,flower_drop,ensure_irrigation
+Tomato,Cherry,Sandy Loam,fruit_set_or_grain_fill,6,80,110,applicable,70,130,medium,30,60,20,40,100,180,fruit_development,18,30,5.5,7.5,60,85,blossom_end_rot,maintain_calcium_levels
+Tomato,Cherry,Sandy Loam,maturity,7,110,130,applicable,30,60,low,10,20,10,20,40,80,ripening,18,30,5.5,7.5,60,85,fruit_cracking,reduce_irrigation
+Tomato,Cherry,Sandy Loam,harvest_ready,8,130,150,applicable,20,40,low,0,10,0,10,20,40,harvest_quality,18,30,5.5,7.5,60,85,overripening,timely_harvest
+Tomato,Roma,Loamy,planting,1,0,7,applicable,10,20,high,10,20,15,30,10,20,root_establishment,18,30,5.5,7.5,60,85,poor_establishment,prepare_seedbed
+Tomato,Roma,Loamy,germination,2,7,14,applicable,20,40,medium,10,20,30,50,10,20,root_development,18,30,5.5,7.5,60,85,poor_emergence,maintain_soil_moisture
+Tomato,Roma,Loamy,seedling,3,14,30,applicable,30,60,high,20,40,20,40,20,40,balanced_growth,18,30,5.5,7.5,60,85,seedling_damping_off,apply_fungicide
+Tomato,Roma,Loamy,vegetative,4,30,60,applicable,60,120,high,80,150,30,60,40,80,leaf_growth,18,30,5.5,7.5,60,85,nutrient_deficiency,apply_nitrogen_fertilizer
+Tomato,Roma,Loamy,flowering,5,60,80,applicable,80,150,medium,40,80,20,40,80,150,flowering_support,18,30,5.5,7.5,60,85,flower_drop,ensure_irrigation
+Tomato,Roma,Loamy,fruit_set_or_grain_fill,6,80,110,applicable,70,130,medium,30,60,20,40,100,180,fruit_development,18,30,5.5,7.5,60,85,blossom_end_rot,maintain_calcium_levels
+Tomato,Roma,Loamy,maturity,7,110,130,applicable,30,60,low,10,20,10,20,40,80,ripening,18,30,5.5,7.5,60,85,fruit_cracking,reduce_irrigation
+Tomato,Roma,Loamy,harvest_ready,8,130,150,applicable,20,40,low,0,10,0,10,20,40,harvest_quality,18,30,5.5,7.5,60,85,overripening,timely_harvest
+Tomato,Beefsteak,Loamy,planting,1,0,7,applicable,10,20,high,10,20,15,30,10,20,root_establishment,18,30,5.5,7.5,60,85,poor_establishment,prepare_seedbed
+Tomato,Beefsteak,Loamy,germination,2,7,14,applicable,20,40,medium,10,20,30,50,10,20,root_development,18,30,5.5,7.5,60,85,poor_emergence,maintain_soil_moisture
+Tomato,Beefsteak,Loamy,seedling,3,14,30,applicable,30,60,high,20,40,20,40,20,40,balanced_growth,18,30,5.5,7.5,60,85,seedling_damping_off,apply_fungicide
+Tomato,Beefsteak,Loamy,vegetative,4,30,60,applicable,60,120,high,80,150,30,60,40,80,leaf_growth,18,30,5.5,7.5,60,85,nutrient_deficiency,apply_nitrogen_fertilizer
+Tomato,Beefsteak,Loamy,flowering,5,60,80,applicable,80,150,medium,40,80,20,40,80,150,flowering_support,18,30,5.5,7.5,60,85,flower_drop,ensure_irrigation
+Tomato,Beefsteak,Loamy,fruit_set_or_grain_fill,6,80,110,applicable,70,130,medium,30,60,20,40,100,180,fruit_development,18,30,5.5,7.5,60,85,blossom_end_rot,maintain_calcium_levels
+Tomato,Beefsteak,Loamy,maturity,7,110,130,applicable,30,60,low,10,20,10,20,40,80,ripening,18,30,5.5,7.5,60,85,fruit_cracking,reduce_irrigation
+Tomato,Beefsteak,Loamy,harvest_ready,8,130,150,applicable,20,40,low,0,10,0,10,20,40,harvest_quality,18,30,5.5,7.5,60,85,overripening,timely_harvest
+Wheat,Hard Red,Sandy,planting,1,0,7,applicable,10,20,high,10,20,20,40,10,20,root_establishment,10,25,6,7.5,50,80,poor_germination,prepare_seedbed
+Wheat,Hard Red,Sandy,germination,2,7,14,applicable,20,40,medium,10,20,30,50,10,20,root_development,10,25,6,7.5,50,80,poor_emergence,maintain_soil_moisture
+Wheat,Hard Red,Sandy,seedling,3,14,30,applicable,30,60,high,20,40,20,40,20,40,balanced_growth,10,25,6,7.5,50,80,weed_competition,early_weeding
+Wheat,Hard Red,Sandy,vegetative,4,30,90,applicable,60,120,high,80,150,30,60,40,80,tillering_growth,10,25,6,7.5,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+Wheat,Hard Red,Sandy,flowering,5,90,120,applicable,80,140,medium,40,80,20,40,80,140,spike_development,10,25,6,7.5,50,80,heat_stress,ensure_irrigation
+Wheat,Hard Red,Sandy,fruit_set_or_grain_fill,6,120,150,applicable,70,130,medium,30,60,20,40,100,160,grain_fill,10,25,6,7.5,50,80,poor_grain_fill,maintain_soil_moisture
+Wheat,Hard Red,Sandy,maturity,7,150,180,applicable,30,60,low,10,20,10,20,40,80,ripening,10,25,6,7.5,50,80,overdrying,reduce_irrigation
+Wheat,Hard Red,Sandy,harvest_ready,8,180,210,applicable,20,40,low,0,10,0,10,20,40,harvest_quality,10,25,6,7.5,50,80,grain_loss,timely_harvest
+Wheat,Soft Red,Clay,planting,1,0,7,applicable,10,20,high,10,20,20,40,10,20,root_establishment,10,25,6,7.5,50,80,poor_establishment,prepare_seedbed
+Wheat,Soft Red,Clay,germination,2,7,14,applicable,20,40,medium,10,20,30,50,10,20,root_development,10,25,6,7.5,50,80,poor_emergence,maintain_soil_moisture
+Wheat,Soft Red,Clay,seedling,3,14,30,applicable,30,60,high,20,40,20,40,20,40,balanced_growth,10,25,6,7.5,50,80,weed_competition,early_weeding
+Wheat,Soft Red,Clay,vegetative,4,30,90,applicable,60,120,high,80,150,30,60,40,80,tillering_growth,10,25,6,7.5,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+Wheat,Soft Red,Clay,flowering,5,90,120,applicable,80,140,medium,40,80,20,40,80,140,spike_development,10,25,6,7.5,50,80,heat_stress,ensure_irrigation
+Wheat,Soft Red,Clay,fruit_set_or_grain_fill,6,120,150,applicable,70,130,medium,30,60,20,40,100,160,grain_fill,10,25,6,7.5,50,80,poor_grain_fill,maintain_soil_moisture
+Wheat,Soft Red,Clay,maturity,7,150,180,applicable,30,60,low,10,20,10,20,40,80,ripening,10,25,6,7.5,50,80,overdrying,reduce_irrigation
+Wheat,Soft Red,Clay,harvest_ready,8,180,210,applicable,20,40,low,0,10,0,10,20,40,harvest_quality,10,25,6,7.5,50,80,grain_loss,timely_harvest
+Wheat,Durum,Peaty,planting,1,0,7,applicable,10,20,high,10,20,20,40,10,20,root_establishment,10,25,6,7.5,50,80,poor_establishment,prepare_seedbed
+Wheat,Durum,Peaty,germination,2,7,14,applicable,20,40,medium,10,20,30,50,10,20,root_development,10,25,6,7.5,50,80,poor_emergence,maintain_soil_moisture
+Wheat,Durum,Peaty,seedling,3,14,30,applicable,30,60,high,20,40,20,40,20,40,balanced_growth,10,25,6,7.5,50,80,weed_competition,early_weeding
+Wheat,Durum,Peaty,vegetative,4,30,90,applicable,60,120,high,80,150,30,60,40,80,tillering_growth,10,25,6,7.5,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+Wheat,Durum,Peaty,flowering,5,90,120,applicable,80,140,medium,40,80,20,40,80,140,spike_development,10,25,6,7.5,50,80,heat_stress,ensure_irrigation
+Wheat,Durum,Peaty,fruit_set_or_grain_fill,6,120,150,applicable,70,130,medium,30,60,20,40,100,160,grain_fill,10,25,6,7.5,50,80,poor_grain_fill,maintain_soil_moisture
+Wheat,Durum,Peaty,maturity,7,150,180,applicable,30,60,low,10,20,10,20,40,80,ripening,10,25,6,7.5,50,80,overdrying,reduce_irrigation
+Wheat,Durum,Peaty,harvest_ready,8,180,210,applicable,20,40,low,0,10,0,10,20,40,harvest_quality,10,25,6,7.5,50,80,grain_loss,timely_harvest
+Rice,Jasmine,Saline,planting,1,0,10,applicable,20,40,high,10,20,20,40,10,20,root_establishment,20,40,5,8,60,90,poor_establishment,level_field
+Rice,Jasmine,Saline,germination,2,10,20,applicable,40,80,medium,10,20,30,50,10,20,root_development,20,40,5,8,60,90,poor_emergence,maintain_water_level
+Rice,Jasmine,Saline,seedling,3,20,40,applicable,60,120,high,20,40,20,40,20,40,early_growth,20,40,5,8,60,90,weed_competition,transplant_seedlings
+Rice,Jasmine,Saline,vegetative,4,40,80,applicable,120,200,high,80,150,30,60,40,80,tillering_growth,20,40,5,8,60,90,nutrient_deficiency,apply_nitrogen_fertilizer
+Rice,Jasmine,Saline,flowering,5,80,110,applicable,150,250,medium,40,80,20,40,80,140,panicle_initiation,20,40,5,8,60,90,heat_stress,maintain_water_depth
+Rice,Jasmine,Saline,fruit_set_or_grain_fill,6,110,140,applicable,120,200,medium,30,60,20,40,100,160,grain_fill,20,40,5,8,60,90,poor_grain_fill,maintain_irrigation
+Rice,Jasmine,Saline,maturity,7,140,170,applicable,60,100,low,10,20,10,20,40,80,ripening,20,40,5,8,60,90,lodging,drain_field
+Rice,Jasmine,Saline,harvest_ready,8,170,200,applicable,30,60,low,0,10,0,10,20,40,harvest_quality,20,40,5,8,60,90,grain_shattering,timely_harvest
+Rice,Arborio,Clay,planting,1,0,7,applicable,20,40,high,10,20,15,25,10,20,root_development,20,40,5,8,60,90,poor_establishment,ensure_proper_land_preparation
+Rice,Arborio,Clay,germination,2,7,14,applicable,40,80,high,10,20,20,40,10,20,root_development,20,40,5,8,60,90,poor_emergence,maintain_soil_moisture
+Rice,Arborio,Clay,seedling,3,14,28,applicable,60,120,high,20,40,20,40,20,40,early_growth,20,40,5,8,60,90,seedling_mortality,apply_balanced_fertilizer
+Rice,Arborio,Clay,vegetative,4,28,60,applicable,120,250,high,60,120,20,40,40,80,leaf_growth,20,40,5,8,60,90,weed_competition,apply_nitrogen_fertilizer
+Rice,Arborio,Clay,flowering,5,60,90,applicable,150,300,medium,40,80,20,40,60,100,reproductive_support,20,40,5,8,60,90,flower_drop,ensure_irrigation
+Rice,Arborio,Clay,fruit_set_or_grain_fill,6,90,120,applicable,120,250,medium,30,60,15,30,60,100,grain_development,20,40,5,8,60,90,grain_shriveling,maintain_soil_moisture
+Rice,Arborio,Clay,maturity,7,120,140,applicable,40,80,low,10,20,10,20,20,40,ripening,20,40,5,8,60,90,lodging,reduce_irrigation
+Rice,Arborio,Clay,harvest_ready,8,140,160,applicable,20,40,low,0,0,0,0,0,0,none,20,40,5,8,60,90,overdrying,harvest_on_time
+Rice,Basmati,Clay,planting,1,0,7,applicable,20,40,high,10,20,15,25,10,20,root_development,20,40,5,8,60,90,poor_establishment,ensure_proper_land_preparation
+Rice,Basmati,Clay,germination,2,7,14,applicable,40,80,high,10,20,20,40,10,20,root_development,20,40,5,8,60,90,poor_emergence,maintain_soil_moisture
+Rice,Basmati,Clay,seedling,3,14,28,applicable,60,120,high,20,40,20,40,20,40,early_growth,20,40,5,8,60,90,seedling_mortality,apply_balanced_fertilizer
+Rice,Basmati,Clay,vegetative,4,28,60,applicable,120,250,high,60,120,20,40,40,80,leaf_growth,20,40,5,8,60,90,weed_competition,apply_nitrogen_fertilizer
+Rice,Basmati,Clay,flowering,5,60,90,applicable,150,300,medium,40,80,20,40,60,100,reproductive_support,20,40,5,8,60,90,flower_drop,ensure_irrigation
+Rice,Basmati,Clay,fruit_set_or_grain_fill,6,90,120,applicable,120,250,medium,30,60,15,30,60,100,grain_development,20,40,5,8,60,90,grain_shriveling,maintain_soil_moisture
+Rice,Basmati,Clay,maturity,7,120,140,applicable,40,80,low,10,20,10,20,20,40,ripening,20,40,5,8,60,90,lodging,reduce_irrigation
+Rice,Basmati,Clay,harvest_ready,8,140,160,applicable,20,40,low,0,0,0,0,0,0,none,20,40,5,8,60,90,overdrying,harvest_on_time
+Millet,Standard,Clay,planting,1,0,5,applicable,10,20,high,10,20,15,25,10,20,root_development,20,35,5,7.5,50,80,poor_establishment,ensure_proper_land_preparation
+Millet,Standard,Clay,germination,2,5,10,applicable,20,40,high,10,20,20,40,10,20,root_development,20,35,5,7.5,50,80,poor_emergence,maintain_soil_moisture
+Millet,Standard,Clay,seedling,3,10,20,applicable,30,60,high,20,40,20,40,20,40,early_growth,20,35,5,7.5,50,80,seedling_mortality,apply_balanced_fertilizer
+Millet,Standard,Clay,vegetative,4,20,45,applicable,80,150,high,50,100,20,40,30,60,leaf_growth,20,35,5,7.5,50,80,weed_competition,apply_nitrogen_fertilizer
+Millet,Standard,Clay,flowering,5,45,65,applicable,100,180,medium,40,80,20,40,50,90,reproductive_support,20,35,5,7.5,50,80,flower_drop,ensure_irrigation
+Millet,Standard,Clay,fruit_set_or_grain_fill,6,65,85,applicable,80,150,medium,30,60,15,30,50,90,grain_development,20,35,5,7.5,50,80,grain_shriveling,maintain_soil_moisture
+Millet,Standard,Clay,maturity,7,85,100,applicable,20,40,low,10,20,10,20,20,40,ripening,20,35,5,7.5,50,80,lodging,reduce_irrigation
+Millet,Standard,Clay,harvest_ready,8,100,110,applicable,10,20,low,0,0,0,0,0,0,none,20,35,5,7.5,50,80,overdrying,harvest_on_time
+Millet,Standard,Sandy,planting,1,0,5,applicable,10,20,high,10,20,15,25,10,20,root_development,20,35,4.8,7,45,80,poor_establishment,ensure_proper_land_preparation
+Millet,Standard,Sandy,germination,2,5,10,applicable,20,40,high,10,20,20,40,10,20,root_development,20,35,4.8,7,45,80,poor_emergence,maintain_soil_moisture
+Millet,Standard,Sandy,seedling,3,10,20,applicable,30,60,high,20,40,20,40,20,40,early_growth,20,35,4.8,7,45,80,seedling_mortality,apply_balanced_fertilizer
+Millet,Standard,Sandy,vegetative,4,20,45,applicable,70,140,high,50,100,20,40,30,60,leaf_growth,20,35,4.8,7,45,80,weed_competition,apply_nitrogen_fertilizer
+Millet,Standard,Sandy,flowering,5,45,65,applicable,90,160,medium,40,80,20,40,50,90,reproductive_support,20,35,4.8,7,45,80,flower_drop,ensure_irrigation
+Millet,Standard,Sandy,fruit_set_or_grain_fill,6,65,85,applicable,70,140,medium,30,60,15,30,50,90,grain_development,20,35,4.8,7,45,80,grain_shriveling,maintain_soil_moisture
+Millet,Standard,Sandy,maturity,7,85,100,applicable,20,40,low,10,20,10,20,20,40,ripening,20,35,4.8,7,45,80,lodging,reduce_irrigation
+Millet,Standard,Sandy,harvest_ready,8,100,110,applicable,10,20,low,0,0,0,0,0,0,none,20,35,4.8,7,45,80,overdrying,harvest_on_time
+Millet,Standard,Loamy,planting,1,0,5,applicable,10,20,high,10,20,15,25,10,20,root_development,20,35,5,7.5,50,80,poor_establishment,ensure_proper_land_preparation
+Millet,Standard,Loamy,germination,2,5,10,applicable,20,40,high,10,20,20,40,10,20,root_development,20,35,5,7.5,50,80,poor_emergence,maintain_soil_moisture
+Millet,Standard,Loamy,seedling,3,10,20,applicable,30,60,high,20,40,20,40,20,40,early_growth,20,35,5,7.5,50,80,seedling_mortality,apply_balanced_fertilizer
+Millet,Standard,Loamy,vegetative,4,20,45,applicable,80,150,high,50,100,20,40,30,60,leaf_growth,20,35,5,7.5,50,80,weed_competition,apply_nitrogen_fertilizer
+Millet,Standard,Loamy,flowering,5,45,65,applicable,100,180,medium,40,80,20,40,50,90,reproductive_support,20,35,5,7.5,50,80,flower_drop,ensure_irrigation
+Millet,Standard,Loamy,fruit_set_or_grain_fill,6,65,85,applicable,80,150,medium,30,60,15,30,50,90,grain_development,20,35,5,7.5,50,80,grain_shriveling,maintain_soil_moisture
+Millet,Standard,Loamy,maturity,7,85,100,applicable,20,40,low,10,20,10,20,20,40,ripening,20,35,5,7.5,50,80,lodging,reduce_irrigation
+Millet,Standard,Loamy,harvest_ready,8,100,110,applicable,10,20,low,0,0,0,0,0,0,none,20,35,5,7.5,50,80,overdrying,harvest_on_time
+Millet,Standard,Silt,planting,1,0,5,applicable,10,20,high,10,20,15,25,10,20,root_development,20,35,5,7.5,50,80,poor_establishment,ensure_proper_land_preparation
+Millet,Standard,Silt,germination,2,5,10,applicable,20,40,high,10,20,20,40,10,20,root_development,20,35,5,7.5,50,80,poor_emergence,maintain_soil_moisture
+Millet,Standard,Silt,seedling,3,10,20,applicable,30,60,high,20,40,20,40,20,40,early_growth,20,35,5,7.5,50,80,seedling_mortality,apply_balanced_fertilizer
+Millet,Standard,Silt,vegetative,4,20,45,applicable,80,150,high,50,100,20,40,30,60,leaf_growth,20,35,5,7.5,50,80,weed_competition,apply_nitrogen_fertilizer
+Millet,Standard,Silt,flowering,5,45,65,applicable,100,180,medium,40,80,20,40,50,90,reproductive_support,20,35,5,7.5,50,80,flower_drop,ensure_irrigation
+Millet,Standard,Silt,fruit_set_or_grain_fill,6,65,85,applicable,80,150,medium,30,60,15,30,50,90,grain_development,20,35,5,7.5,50,80,grain_shriveling,maintain_soil_moisture
+Millet,Standard,Silt,maturity,7,85,100,applicable,20,40,low,10,20,10,20,20,40,ripening,20,35,5,7.5,50,80,lodging,reduce_irrigation
+Millet,Standard,Silt,harvest_ready,8,100,110,applicable,10,20,low,0,0,0,0,0,0,none,20,35,5,7.5,50,80,overdrying,harvest_on_time
+Finger Millet,Standard,Clay,planting,1,0,3,applicable,5,10,high,0,10,10,20,5,10,root_establishment,20,35,5,7.5,50,80,poor_emergence,ensure_proper_seed_depth
+Finger Millet,Standard,Clay,germination,2,3,7,applicable,10,20,high,10,20,20,40,5,15,root_development,20,35,5,7.5,50,80,poor_germination,maintain_soil_moisture
+Finger Millet,Standard,Clay,seedling,3,7,15,applicable,15,30,high,20,40,20,40,10,20,early_growth,20,35,5,7.5,50,80,weed_competition,early_weeding
+Finger Millet,Standard,Clay,vegetative,4,15,40,applicable,30,60,high,40,60,20,40,20,40,leaf_development,20,35,5,7.5,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+Finger Millet,Standard,Clay,flowering,5,40,60,applicable,40,80,medium,20,40,20,40,30,50,reproductive_growth,20,35,5,7.5,50,80,flower_drop,maintain_water_supply
+Finger Millet,Standard,Clay,fruit_set_or_grain_fill,6,60,90,applicable,30,70,medium,10,30,20,40,40,60,grain_filling,20,35,5,7.5,50,80,poor_grain_fill,apply_potassium_fertilizer
+Finger Millet,Standard,Clay,maturity,7,90,110,applicable,10,30,low,0,10,10,20,10,20,ripening,20,35,5,7.5,50,80,pest_attack,monitor_crop
+Finger Millet,Standard,Clay,harvest_ready,8,110,120,applicable,5,10,low,0,5,0,10,5,10,harvest,20,35,5,7.5,50,80,grain_loss,harvest_on_time
+Sorghum,Standard,Clay,planting,1,0,3,applicable,5,10,high,0,10,10,25,5,10,root_establishment,20,35,5,7.5,50,80,poor_emergence,ensure_proper_seed_depth
+Sorghum,Standard,Clay,germination,2,3,7,applicable,10,20,high,10,25,20,40,5,15,root_development,20,35,5,7.5,50,80,poor_germination,maintain_soil_moisture
+Sorghum,Standard,Clay,seedling,3,7,15,applicable,15,30,high,20,40,20,40,10,20,early_growth,20,35,5,7.5,50,80,weed_competition,early_weeding
+Sorghum,Standard,Clay,vegetative,4,15,45,applicable,30,60,high,50,80,25,50,20,40,leaf_development,20,35,5,7.5,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+Sorghum,Standard,Clay,flowering,5,45,65,applicable,40,80,medium,20,40,20,40,30,50,reproductive_growth,20,35,5,7.5,50,80,flower_drop,maintain_water_supply
+Sorghum,Standard,Clay,fruit_set_or_grain_fill,6,65,95,applicable,30,70,medium,10,30,20,40,40,60,grain_filling,20,35,5,7.5,50,80,poor_grain_fill,apply_potassium_fertilizer
+Sorghum,Standard,Clay,maturity,7,95,115,applicable,10,30,low,0,10,10,20,10,20,ripening,20,35,5,7.5,50,80,pest_attack,monitor_crop
+Sorghum,Standard,Clay,harvest_ready,8,115,125,applicable,5,10,low,0,5,0,10,5,10,harvest,20,35,5,7.5,50,80,grain_loss,harvest_on_time
+Green Gram,Standard,Clay,planting,1,0,3,applicable,5,10,high,0,10,20,40,5,10,root_establishment,20,35,5,7.5,50,80,poor_emergence,ensure_proper_seed_depth
+Green Gram,Standard,Clay,germination,2,3,6,applicable,10,20,high,10,20,20,40,5,15,root_development,20,35,5,7.5,50,80,poor_germination,maintain_soil_moisture
+Green Gram,Standard,Clay,seedling,3,6,12,applicable,15,30,high,10,25,20,40,10,20,early_growth,20,35,5,7.5,50,80,weed_competition,early_weeding
+Green Gram,Standard,Clay,vegetative,4,12,30,applicable,25,50,high,10,25,20,40,20,40,leaf_development,20,35,5,7.5,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+Green Gram,Standard,Clay,flowering,5,30,45,applicable,30,60,medium,10,20,20,40,30,50,reproductive_growth,20,35,5,7.5,50,80,flower_drop,maintain_water_supply
+Green Gram,Standard,Clay,fruit_set_or_grain_fill,6,45,65,applicable,25,50,medium,5,15,20,40,40,60,grain_filling,20,35,5,7.5,50,80,poor_pod_fill,apply_potassium_fertilizer
+Green Gram,Standard,Clay,maturity,7,65,80,applicable,10,25,low,0,10,10,20,10,20,ripening,20,35,5,7.5,50,80,pest_attack,monitor_crop
+Green Gram,Standard,Clay,harvest_ready,8,80,90,applicable,5,10,low,0,5,0,10,5,10,harvest,20,35,5,7.5,50,80,shattering_loss,harvest_on_time
+Black Gram,Standard,Clay,planting,1,0,3,applicable,5,10,high,0,10,20,40,5,10,root_establishment,20,35,5,7.5,50,80,poor_emergence,ensure_proper_seed_depth
+Black Gram,Standard,Clay,germination,2,3,6,applicable,10,20,high,10,20,20,40,5,15,root_development,20,35,5,7.5,50,80,poor_germination,maintain_soil_moisture
+Black Gram,Standard,Clay,seedling,3,6,12,applicable,15,30,high,10,25,20,40,10,20,early_growth,20,35,5,7.5,50,80,weed_competition,early_weeding
+Black Gram,Standard,Clay,vegetative,4,12,30,applicable,25,50,high,10,25,20,40,20,40,leaf_development,20,35,5,7.5,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+Black Gram,Standard,Clay,flowering,5,30,45,applicable,30,60,medium,10,20,20,40,30,50,reproductive_growth,20,35,5,7.5,50,80,flower_drop,maintain_water_supply
+Black Gram,Standard,Clay,fruit_set_or_grain_fill,6,45,65,applicable,25,50,medium,5,15,20,40,40,60,grain_filling,20,35,5,7.5,50,80,poor_pod_fill,apply_potassium_fertilizer
+Black Gram,Standard,Clay,maturity,7,65,80,applicable,10,25,low,0,10,10,20,10,20,ripening,20,35,5,7.5,50,80,pest_attack,monitor_crop
+Black Gram,Standard,Clay,harvest_ready,8,80,90,applicable,5,10,low,0,5,0,10,5,10,harvest,20,35,5,7.5,50,80,shattering_loss,harvest_on_time
+Pigeon Pea,Standard,Clay,planting,1,0,3,applicable,5,10,high,0,10,20,40,5,10,root_establishment,18,38,5,7,50,80,poor_emergence,ensure_proper_seed_depth
+Pigeon Pea,Standard,Clay,germination,2,3,7,applicable,10,20,high,10,20,20,40,5,15,root_development,18,38,5,7,50,80,poor_germination,maintain_soil_moisture
+Pigeon Pea,Standard,Clay,seedling,3,7,20,applicable,15,30,high,10,25,20,40,10,20,early_growth,18,38,5,7,50,80,weed_competition,early_weeding
+Pigeon Pea,Standard,Clay,vegetative,4,20,70,applicable,30,60,high,10,25,20,40,20,40,leaf_development,18,38,5,7,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+Pigeon Pea,Standard,Clay,flowering,5,70,110,applicable,40,80,medium,10,20,20,40,30,50,reproductive_growth,18,38,5,7,50,80,flower_drop,maintain_water_supply
+Pigeon Pea,Standard,Clay,fruit_set_or_grain_fill,6,110,150,applicable,30,70,medium,5,15,20,40,40,60,grain_filling,18,38,5,7,50,80,poor_pod_fill,apply_potassium_fertilizer
+Pigeon Pea,Standard,Clay,maturity,7,150,180,applicable,10,30,low,0,10,10,20,10,20,ripening,18,38,5,7,50,80,pest_attack,monitor_crop
+Pigeon Pea,Standard,Clay,harvest_ready,8,180,200,applicable,5,10,low,0,5,0,10,5,10,harvest,18,38,5,7,50,80,grain_loss,harvest_on_time
+Chickpea,Standard,Clay,planting,1,0,3,applicable,5,10,high,0,10,20,40,5,10,root_establishment,20,30,6,8,40,70,poor_emergence,ensure_proper_seed_depth
+Chickpea,Standard,Clay,germination,2,3,7,applicable,10,20,high,10,20,20,40,5,15,root_development,20,30,6,8,40,70,poor_germination,maintain_soil_moisture
+Chickpea,Standard,Clay,seedling,3,7,20,applicable,15,30,high,10,25,20,40,10,20,early_growth,20,30,6,8,40,70,weed_competition,early_weeding
+Chickpea,Standard,Clay,vegetative,4,20,50,applicable,25,50,high,10,25,20,40,20,40,leaf_development,20,30,6,8,40,70,nutrient_deficiency,apply_nitrogen_fertilizer
+Chickpea,Standard,Clay,flowering,5,50,80,applicable,30,60,medium,10,20,20,40,30,50,reproductive_growth,20,30,6,8,40,70,flower_drop,maintain_water_supply
+Chickpea,Standard,Clay,fruit_set_or_grain_fill,6,80,110,applicable,25,50,medium,5,15,20,40,40,60,grain_filling,20,30,6,8,40,70,poor_pod_fill,apply_potassium_fertilizer
+Chickpea,Standard,Clay,maturity,7,110,130,applicable,10,25,low,0,10,10,20,10,20,ripening,20,30,6,8,40,70,pest_attack,monitor_crop
+Chickpea,Standard,Clay,harvest_ready,8,130,150,applicable,5,10,low,0,5,0,10,5,10,harvest,20,30,6,8,40,70,grain_loss,harvest_on_time
+Cowpea,Standard,Clay,planting,1,0,3,applicable,5,10,high,0,10,20,40,5,10,root_establishment,20,35,5,7.5,50,80,poor_emergence,ensure_proper_seed_depth
+Cowpea,Standard,Clay,germination,2,3,6,applicable,10,20,high,10,20,20,40,5,15,root_development,20,35,5,7.5,50,80,poor_germination,maintain_soil_moisture
+Cowpea,Standard,Clay,seedling,3,6,15,applicable,15,30,high,10,25,20,40,10,20,early_growth,20,35,5,7.5,50,80,weed_competition,early_weeding
+Cowpea,Standard,Clay,vegetative,4,15,40,applicable,25,50,high,10,25,20,40,20,40,leaf_development,20,35,5,7.5,50,80,nutrient_deficiency,apply_nitrogen_fertilizer
+Cowpea,Standard,Clay,flowering,5,40,60,applicable,30,60,medium,10,20,20,40,30,50,reproductive_growth,20,35,5,7.5,50,80,flower_drop,maintain_water_supply
+Cowpea,Standard,Clay,fruit_set_or_grain_fill,6,60,90,applicable,25,50,medium,5,15,20,40,40,60,grain_filling,20,35,5,7.5,50,80,poor_pod_fill,apply_potassium_fertilizer
+Cowpea,Standard,Clay,maturity,7,90,110,applicable,10,25,low,0,10,10,20,10,20,ripening,20,35,5,7.5,50,80,pest_attack,monitor_crop
+Cowpea,Standard,Clay,harvest_ready,8,110,120,applicable,5,10,low,0,5,0,10,5,10,harvest,20,35,5,7.5,50,80,grain_loss,harvest_on_time
